@@ -1,1 +1,0 @@
-Vemos cómo ha quedado el resultado de un ejemplo.
