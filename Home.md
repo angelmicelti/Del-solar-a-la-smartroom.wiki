@@ -18,3 +18,4 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ### [Tarea 4: construcción de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-04:-construcci%C3%B3n-de-la-habitaci%C3%B3n).  
 ### [Tarea 5: instalación eléctrica de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-05:-instalaci%C3%B3n-el%C3%A9ctrica).
 ### [Tarea 6: automatizamos la iluminación (detector de luz)](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-06:-luz-autom%C3%A1tica).
+### [Tarea 7: llave digital](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-07:-llave-digital)
