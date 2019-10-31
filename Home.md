@@ -1,1 +1,20 @@
-Bienvenidos a la página de este proyecto
+# Introducción
+Desde [nuestro Departamento de Tecnología](https://tecnovilladiego.blogspot.com/) tenemos el convencimiento de que es fundamental que el alumnado aprenda haciendo.  
+En ese sentido, trabajamos por elaborar una programación didáctica en torno a la construcción de objetos y sistemas que nos permitan alcanzar los objetivos de aprendizaje marcados con nuestro alumnado.  
+Es por ello que, desde hace unos años, venimos concretando unos proyectos que nos permiten trabajar en esa línea.  
+Surgió entonces la idea, en 4º de E.S.O., de construyir un "gran proyecto" formado por sencillos "subproyectos" que nos permitieran ir abordando los contenidos de dicho nivel. Surgieron entonces ideas como:  
+* Construcción de la maqueta de una nave industrial.
+* Construcción de la maqueta de una vivienda.
+
+Finalmente, hemos desembocado en trasladar esta última idea a **sólo una habitación**, no por reducir la dificultad, sino por reducir la dispersión de nuestro alumnado, que llegaba un momento en que se encontraba un poco perdido, y el resultado era el abandono del proyecto.
+
+## Propuestas y tareas.  
+En primer lugar, organizamos al alumnado en grupos de trabajo de no más de cuatro personas, mezclando ambos sexos.  
+Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener **dos tareas** (una de diseño y otra de construcción):  
+ 
+### [Tarea 1: dibujo del plano de planta de la maqueta](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-1:-plano-de-planta)  
+### Tarea 2 trazado, corte y distribución de la base de la maqueta.  
+### [Tarea 3: dibujo de las piezas que conformarán el alzamiento de muros](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-2:-alzamiento-de-muros)  
+### Tarea 4: construcción de la habitación.  
+### Tarea 5: instalación eléctrica de la habitación.
+### Tarea 6: automatizamos la iluminación (detector de luz).
