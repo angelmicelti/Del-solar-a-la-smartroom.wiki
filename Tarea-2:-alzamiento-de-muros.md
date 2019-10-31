@@ -1,0 +1,1 @@
+Puedes consultar la propuesta 2 en [este enlace](https://docs.google.com/document/d/11zOde6OJnI5lY2EDGlWE15KJjpSLiEKZuABU6-YV3o4/edit?usp=sharing).
