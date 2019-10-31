@@ -8,7 +8,7 @@ Surgió entonces la idea, en 4º de E.S.O., de construyir un "gran proyecto" for
 
 Finalmente, hemos desembocado en trasladar esta última idea a **sólo una habitación**, no por reducir la dificultad, sino por reducir la dispersión de nuestro alumnado, que llegaba un momento en que se encontraba un poco perdido, y el resultado era el abandono del proyecto.
 
-## Propuestas y tareas  
+## Propuestas de trabajo. Tareas  
 En primer lugar, organizamos al alumnado en grupos de trabajo de no más de cuatro personas, mezclando ambos sexos.  
 Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener **dos tareas** (una de diseño y otra de construcción):  
  
