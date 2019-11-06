@@ -4,9 +4,9 @@ TO-DO
 * Puerta con clave por teclado
 
 
-Idea: abrir una puerta con sensor de distancia
+* Idea: abrir una puerta con sensor de distancia
 
-Idea: abrir una puerta con sensor RF ID
+* Idea: abrir una puerta con tarjetas RF ID
 
-Idea: un sensor HC sr04 detecta la presencia de una persona y activa un lector RF id. Sería un mecanismo de doble seguridad si el sensor HC sr04 no activado el lector no se podrá acceder de ninguna manera a la habitación
+* Idea: un sensor HC sr04 detecta la presencia de una persona y activa un lector RF id. Sería un mecanismo de doble seguridad si el sensor HC sr04 no activado el lector no se podrá acceder de ninguna manera a la habitación
 Lo mismo con sensor de infrarrojos
