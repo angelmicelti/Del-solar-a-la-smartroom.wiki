@@ -1,1 +1,0 @@
-Partimos de la siguiente propuesta de trabajo.
