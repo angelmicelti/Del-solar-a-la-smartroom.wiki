@@ -14,7 +14,7 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
  
 ### [Tarea 1: dibujo del plano de planta de la maqueta](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-01:-plano-de-planta)  
 ### [Tarea 2 trazado, corte y distribución de la base de la maqueta](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-02:-base-de-la-maqueta).  
-### [Tarea 3: dibujo de las piezas que conformarán el alzamiento de muros](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-03:-alzamiento-de-muros)  
+### [Tarea 3: dibujo de las piezas que formarán las paredes](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-03:-alzamiento-de-muros)  
 ### [Tarea 4: construcción de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-04:-construcci%C3%B3n-de-la-habitaci%C3%B3n).  
 ### [Tarea 5: instalación eléctrica de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-05:-instalaci%C3%B3n-el%C3%A9ctrica).
 ### [Tarea 6: automatizamos la iluminación (detector de luz)](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Tarea-06:-luz-autom%C3%A1tica).
