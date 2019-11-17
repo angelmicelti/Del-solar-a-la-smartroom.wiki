@@ -4,3 +4,9 @@ Por eso se le invita al diseño de los propios símbolos y la creación de bloqu
 
 El resultado podría ser algo parecido a esto:  
 
+### PLANO DE LA INSTALACIÓN DE ALUMBRADO  
+![Plano la instalación de alumbrado](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea05/Prop3Tar5Alumbrado.jpg)  
+
+### PLANO DE LA INSTALACIÓN DE FUERZA  
+
+### PLANO DE AMBAS INSTALACIONES SUPERPUESTAS  
