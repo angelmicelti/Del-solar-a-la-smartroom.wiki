@@ -6,9 +6,12 @@ En este esquema, yo he dibujado todas las posibilidades que se me han ocurrido:
 * Punto de luz simple conmutado.  
 
 
-![Esquema del montaje de la instalación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea05/InstalacionHabitacion.png)  
+![Esquema del montaje de la instalación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/InstalacionHabitacion01.png)  
 
-Aunque, el que yo voy a montar es una mezcla del segundo y el tercer. Yo he elegido la instalación de **dos puntos de luz conmutados**. Su esquema quedaría algo así:
+Aunque, el que yo voy a montar es una mezcla del segundo y el tercero. Yo he elegido la instalación de **dos puntos de luz conmutados**. Su esquema quedaría algo así:  
+
+![Esquema del montaje de mi instalación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/InstalacionHabitacion02.png)  
+
 
 Si te fijas, he realizado la caja de derivación aparte, para colocarla en la parte superior de la puerta de la maqueta. Ello busca que no tenga tanto lío de cables en el exterior.  
 
