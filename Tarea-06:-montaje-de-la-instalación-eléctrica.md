@@ -30,9 +30,19 @@ Aquí dejo unas imágenes que me parecen interesantes:
 ![Detalle de los PIAs](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6DetallePIAS.png "Detalle de los PIAs")  
 
 
-### Detalle de los PIAs
+### Detalle de la caja de derivación
 
-![Detalle de los caja de derivación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6DetalleCajaDerivacion.png "Detalle de la caja de derivación")  
+![Detalle de la caja de derivación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6DetalleCajaDerivación.png "Detalle de la caja de derivación")  
+
+
+### Toma de fuerza 1
+
+![Toma de fuerza 1](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6TomaFuerza1.png "Detalle de la toma de fuerza 1")  
+
+
+### Toma de fuerza 2 y conmutadores
+
+![Toma de fuerza 2 y conmutadores](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6DetalleConmutadoresTomaFuerza2.png "Detalle de la toma de fuerza 2 y de los conmutadores")  
 
 
 
