@@ -10,7 +10,11 @@ En este esquema, yo he dibujado todas las posibilidades que se me han ocurrido:
 
 Aunque, el que yo voy a montar es una mezcla del segundo y el tercer. Yo he elegido la instalación de **dos puntos de luz conmutados**. Su esquema quedaría algo así:
 
+Si te fijas, he realizado la caja de derivación aparte, para colocarla en la parte superior de la puerta de la maqueta. Ello busca que no tenga tanto lío de cables en el exterior.  
 
+Para facilitar el montaje, he ido presentando cada uno de los cables que iba a instalar, y cortándolos a medida.  
+Una vez cortados, los introducía en su correspondiente clema.  
+Cuando ya he tenido todos los cables dentro de sus clemas, he procedido a la fijación de las mismas en el lugar en el que iban a ir.  
 
 El resultado puede verse en este vídeo:  
 [![Instalación de la habitación](http://img.youtube.com/vi/f7Pk4fKQdoU/0.jpg)](http://www.youtube.com/watch?v=f7Pk4fKQdoU "Instalación de la habitación")  
