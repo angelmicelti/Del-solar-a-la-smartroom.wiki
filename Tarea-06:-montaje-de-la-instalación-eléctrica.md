@@ -21,7 +21,14 @@ Cuando ya he tenido todos los cables dentro de sus clemas, he procedido a la fij
 
 Aquí dejo unas imágenes que me parecen interesantes:  
 
+### Cuadro General de Mando y Protección
+
+![CGMP](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6CGMP.png "Cuadro General de Mando y Protección")  
+
+### Detalle de los PIAs
+
 ![Detalle de los PIAs](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6DetallePIAS.png "Detalle de los PIAs")  
+
 
 
 El resultado puede verse en este vídeo:  
