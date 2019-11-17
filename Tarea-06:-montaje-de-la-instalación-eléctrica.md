@@ -45,8 +45,17 @@ Aquí dejo unas imágenes que me parecen interesantes:
 ![Toma de fuerza 2 y conmutadores](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6DetalleConmutadoresTomaFuerza2.png "Detalle de la toma de fuerza 2 y de los conmutadores")  
 
 
+### Vista del interior (sin lámparas)
 
-El resultado puede verse en este vídeo:  
+![Vista del interior (sin lámparas)](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6Interior1.png "Vista del interior (sin lámparas)")  
+
+
+### Vista del interior y de las lámparas (techo)
+
+![Vista del interior](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6Interior2.png "Vista del interior y de las lámparas")  
+
+
+Podemos ver el funcionamiento en este vídeo:  
 
 
 [![Instalación de la habitación](http://img.youtube.com/vi/f7Pk4fKQdoU/0.jpg)](http://www.youtube.com/watch?v=f7Pk4fKQdoU "Instalación de la habitación")  
