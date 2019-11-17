@@ -17,6 +17,8 @@ Una vez cortados, los introducía en su correspondiente clema.
 Cuando ya he tenido todos los cables dentro de sus clemas, he procedido a la fijación de las mismas en el lugar en el que iban a ir.  
 
 El resultado puede verse en este vídeo:  
+
+
 [![Instalación de la habitación](http://img.youtube.com/vi/f7Pk4fKQdoU/0.jpg)](http://www.youtube.com/watch?v=f7Pk4fKQdoU "Instalación de la habitación")  
 
 
