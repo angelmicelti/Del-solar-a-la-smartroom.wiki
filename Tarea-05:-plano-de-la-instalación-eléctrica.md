@@ -5,8 +5,13 @@ Por eso se le invita al diseño de los propios símbolos y la creación de bloqu
 El resultado podría ser algo parecido a esto:  
 
 ### PLANO DE LA INSTALACIÓN DE ALUMBRADO  
-![Plano la instalación de alumbrado](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea05/Prop3Tar5Alumbrado.jpg)  
+![Plano la instalación de alumbrado](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea05/Prop3Tar5Alumbrado.png)  
 
 ### PLANO DE LA INSTALACIÓN DE FUERZA  
 
+![Plano la instalación de fuerza](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea05/Prop3Tar5Fuerza.png)  
+
+
 ### PLANO DE AMBAS INSTALACIONES SUPERPUESTAS  
+
+![Plano de las dos instalaciones](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea05/Prop3Tar5Todo.png)  
