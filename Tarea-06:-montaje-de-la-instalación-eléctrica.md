@@ -12,11 +12,18 @@ Aunque, el que yo voy a montar es una mezcla del segundo y el tercero. Yo he ele
 
 ![Esquema del montaje de mi instalación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/InstalacionHabitacion02.png "Esquema de montaje de la instalación de mi habitación")  
 
+El esquema multifilar te puede ayudar también:  
+
+![Esquema multifilar](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/InstalacionHabitacion03.png "Esquema multifilar")  
+
+
 
 Si te fijas, he realizado la caja de derivación aparte, para colocarla en la parte superior de la puerta de la maqueta. Ello busca que no tenga tanto lío de cables en el exterior.  
 
 Para facilitar el montaje, he ido presentando cada uno de los cables que iba a instalar, y cortándolos a medida.  
 Una vez cortados, los introducía en su correspondiente clema.  
+
+
 Cuando ya he tenido todos los cables dentro de sus clemas, he procedido a la fijación de las mismas en el lugar en el que iban a ir.  
 
 Aquí dejo unas imágenes que me parecen interesantes:  
