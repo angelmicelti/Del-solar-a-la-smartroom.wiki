@@ -13,5 +13,7 @@ Aquí dejo cómo han quedado las piezas:
 ![Piezas 1, 2 y 3](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea04/Prop2Tar4_PiezasCortadas.jpg "Piezas fabricadas en cartón")  
   
   
-Ahora, vamos con el pegado sobre la base. Finalmente, nos queda así:  
+Ahora, vamos con el pegado sobre la base.  Lo voy a hacer con silicona caliente, que también permite trabajar bastante rápido, y da muy buenos resultados.  
+
+Finalmente, nos queda así:  
 
