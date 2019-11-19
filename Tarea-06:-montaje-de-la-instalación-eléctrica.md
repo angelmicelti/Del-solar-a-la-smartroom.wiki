@@ -73,11 +73,11 @@ Podemos ver el funcionamiento en este vídeo:
 Dos alumnos del curso 2019-2020, José Antonio Rodríguez Cantillo y Francisco Javier Sojo Naranjo, insistieron en introducir una **conmutación hotel**, consistente en la posibilidad de encender y apagar una luz desde tres puntos distintos de la habitación.  
 
 
-Se les sugirió que investigaran el montaje, y el resultado se ofrece a continuación:  
+Les pedí que investigaran el montaje, y la información que encontraron les permitió montar un circuito similar a éste:  
 
 ![Conmutación hotel](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/ConmutacionHotel.gif "Funcionamiento de la conmutación hotel")  
 
 
-Y dicho y hecho: en poco tiempo montaron el circuito con dos conmutadores y una llave de cruce, y lo hicieron funcionar.
+Y dicho y hecho: en poco tiempo montaron el circuito con dos conmutadores y una llave de cruce, y lo hicieron funcionar. ¡La luz se podía encender y apagar desde tres puntos distintos!
 
 ### TO-DO (INCLUIR FOTO)
