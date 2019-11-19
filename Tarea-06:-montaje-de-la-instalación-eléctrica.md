@@ -76,3 +76,8 @@ Dos alumnos del curso 2019-2020, José Antonio Rodríguez Cantillo y Francisco J
 Se les sugirió que investigaran el montaje, y el resultado se ofrece a continuación:  
 
 ![Conmutación hotel](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/ConmutacionHotel.gif "Funcionamiento de la conmutación hotel")  
+
+
+Y dicho y hecho: en poco tiempo montaron el circuito con dos conmutadores y una llave de cruce, y lo hicieron funcionar.
+
+### TO-DO (INCLUIR FOTO)
