@@ -68,3 +68,11 @@ Podemos ver el funcionamiento en este vídeo:
 [![Instalación de la habitación](http://img.youtube.com/vi/f7Pk4fKQdoU/0.jpg)](http://www.youtube.com/watch?v=f7Pk4fKQdoU "Instalación de la habitación")  
 
 
+## La conmutación "hotel"  
+
+Dos alumnos del curso 2019-2020, José Antonio Rodríguez Cantillo y Francisco Javier Sojo Naranjo, insistieron en introducir una **conmutación hotel**, consistente en la posibilidad de encender y apagar una luz desde tres puntos distintos de la habitación.  
+
+
+Se les sugirió que investigaran el montaje, y el resultado se ofrece a continuación:  
+
+![Conmutación hotel](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/ConmutacionHotel.gif "Funcionamiento de la conmutación hotel")  
