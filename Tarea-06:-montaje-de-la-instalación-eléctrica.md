@@ -3,7 +3,7 @@ Finalmente, viene la fase de montaje. Para ello, me he hecho un esquema con [dra
 ## Contenido
 * [Esquema de montaje de una instalación general](#Esquema-de-montaje-de-una-instalaci%C3%B3n-general)
 * [Imágenes](#Im%C3%A1genes)
-  - [Cuadro general de mando y protección](#Cuadro-general-de-mando-y-protección
+  - [Cuadro general de mando y protección](#Cuadro-general-de-mando-y-protección)
 * [Vídeo de funcionamiento](#v%C3%ADdeo-de-funcionamiento)
 * [La conmutación hotel](#la-conmutaci%C3%B3n-hotel)
 
