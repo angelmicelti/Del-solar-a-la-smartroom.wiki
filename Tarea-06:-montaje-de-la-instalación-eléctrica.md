@@ -8,7 +8,8 @@ Finalmente, viene la fase de montaje. Para ello, me he hecho un esquema con [dra
   - [Detalle de la caja de derivación](#detalle-de-la-caja-de-derivación)
   - [Toma de fuerza 1](#toma-de-fuerza-1)
   - [Toma de fuerza 2 y conmutadores](#toma-de-fuerza-2-y-conmutadores)
-  - [Vista del interior (sin lámparas)](#vista-del-interior-(sin-lámparas))
+  - [Vista del interior (sin lámparas)](#vista-del-interior-sin-lámparas)
+  - [Vista del interior y de las lámparas (techo)](#vista-del-interior-y-de-las-lámparas-techo)
 * [Vídeo de funcionamiento](#v%C3%ADdeo-de-funcionamiento)
 * [La conmutación hotel](#la-conmutaci%C3%B3n-hotel)
 
