@@ -4,7 +4,10 @@ En este esquema, yo he dibujado todas las posibilidades que se me han ocurrido:
 * Punto de luz simple.  
 * Punto de luz doble.  
 * Punto de luz simple conmutado.  
+* Punto de luz con conmutación hotel (activación/desactivación desde tres puntos).  
 
+
+## Esquema de montaje de una instalación general
 
 ![Esquema del montaje de la instalación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/InstalacionHabitacion01.png "Esquema de montaje de una instalación")  
 
@@ -25,6 +28,8 @@ Una vez cortados, los introducía en su correspondiente clema.
 
 
 Cuando ya he tenido todos los cables dentro de sus clemas, he procedido a la fijación de las mismas en el lugar en el que iban a ir.  
+
+## Imágenes
 
 Aquí dejo unas imágenes que me parecen interesantes:  
 
