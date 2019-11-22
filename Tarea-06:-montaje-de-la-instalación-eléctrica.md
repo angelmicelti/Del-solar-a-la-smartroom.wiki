@@ -2,6 +2,8 @@ Finalmente, viene la fase de montaje. Para ello, me he hecho un esquema con [dra
 
 ## Contenido
 * [Esquema de montaje de una instalación general](#Esquema-de-montaje-de-una-instalaci%C3%B3n-general)
+* [Esquema de montaje de mi instalación](#Esquema-de-montaje-de-mi-instalación)
+* [Esquema multifilar](#Esquema-multifilar)
 * [Imágenes](#Im%C3%A1genes)
   - [Cuadro general de mando y protección](#Cuadro-general-de-mando-y-protección)
   - [Detalle de los PIAs](#detalle-de-los-PIAs)
@@ -12,6 +14,7 @@ Finalmente, viene la fase de montaje. Para ello, me he hecho un esquema con [dra
   - [Vista del interior y de las lámparas (techo)](#vista-del-interior-y-de-las-lámparas-techo)
 * [Vídeo de funcionamiento](#v%C3%ADdeo-de-funcionamiento)
 * [La conmutación hotel](#la-conmutaci%C3%B3n-hotel)
+  - [Vídeo de funcionamiento](#Vídeo)
 
 ## Esquema de montaje de una instalación general
 
@@ -24,9 +27,13 @@ En este esquema, yo he dibujado todas las posibilidades que se me han ocurrido:
 
 ![Esquema del montaje de la instalación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/InstalacionHabitacion01.png "Esquema de montaje de una instalación")  
 
-Aunque, el que yo voy a montar es una mezcla del segundo y el tercero. Yo he elegido la instalación de **dos puntos de luz conmutados**. Su esquema quedaría algo así:  
+## Esquema de montaje de mi instalación
+
+El circuito que yo voy a montar es una mezcla del segundo y el tercero. Yo he elegido la instalación de **dos puntos de luz conmutados**. Su esquema quedaría algo así:  
 
 ![Esquema del montaje de mi instalación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/InstalacionHabitacion02.png "Esquema de montaje de la instalación de mi habitación")  
+
+## Esquema multifilar
 
 El esquema multifilar te puede ayudar también:  
 
@@ -98,5 +105,8 @@ Les pedí que investigaran el montaje, y la información que encontraron les per
 
 
 Y dicho y hecho: en poco tiempo montaron el circuito con dos conmutadores y una llave de cruce, y lo hicieron funcionar. ¡La luz se podía encender y apagar desde tres puntos distintos!
+
+### Vídeo  
+
 
 [![Conmutación hotel](http://img.youtube.com/vi/e_vKzrodp2U/0.jpg)](http://www.youtube.com/watch?v=e_vKzrodp2U "Pulsa para ver la conmutación hotel funcionando")  
