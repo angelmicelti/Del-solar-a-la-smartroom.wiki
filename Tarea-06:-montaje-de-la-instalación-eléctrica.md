@@ -1,13 +1,19 @@
 Finalmente, viene la fase de montaje. Para ello, me he hecho un esquema con [draw.io](https://www.draw.io/) que me ayude en el proceso, para  no perderme con los cables.  
 
+## Contenido
+* [Esquema de montaje de una instalación general](#Esquema-de-montaje-de-una-instalaci%C3%B3n-general)
+* [Imágenes](#Im%C3%A1genes)
+* [Vídeo de funcionamiento](#v%C3%ADdeo-de-funcionamiento)
+* [La conmutación hotel](#la-conmutaci%C3%B3n-hotel)
+
+## Esquema de montaje de una instalación general
+
 En este esquema, yo he dibujado todas las posibilidades que se me han ocurrido:  
 * Punto de luz simple.  
 * Punto de luz doble.  
 * Punto de luz simple conmutado.  
 * Punto de luz con conmutación hotel (activación/desactivación desde tres puntos).  
 
-
-## Esquema de montaje de una instalación general
 
 ![Esquema del montaje de la instalación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/InstalacionHabitacion01.png "Esquema de montaje de una instalación")  
 
@@ -66,6 +72,7 @@ Aquí dejo unas imágenes que me parecen interesantes:
 
 ![Vista del interior](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6Interior2.png "Vista del interior y de las lámparas")  
 
+## Vídeo de funcionamiento
 
 Podemos ver el funcionamiento en este vídeo:  
 
