@@ -12,7 +12,7 @@ Finalmente, viene la fase de montaje. Para ello, me he hecho un esquema con [dra
   - [Toma de fuerza 2 y conmutadores](#toma-de-fuerza-2-y-conmutadores)
   - [Vista del interior (sin lámparas)](#vista-del-interior-sin-lámparas)
   - [Vista del interior y de las lámparas (techo)](#vista-del-interior-y-de-las-lámparas-techo)
-* [Vídeo de funcionamiento](#v%C3%ADdeo-de-funcionamiento)
+* [Vídeo de funcionamiento de mi instalación](#v%C3%ADdeo-de-funcionamiento-de-mi-instalación)
 * [La conmutación hotel](#la-conmutaci%C3%B3n-hotel)
   - [Vídeo de funcionamiento](#Vídeo)
 
@@ -86,7 +86,7 @@ Aquí dejo unas imágenes que me parecen interesantes:
 
 ![Vista del interior](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/Prop3Tar6Interior2.png "Vista del interior y de las lámparas")  
 
-## Vídeo de funcionamiento
+## Vídeo de funcionamiento de mi instalación
 
 Podemos ver el funcionamiento en este vídeo:  
 
