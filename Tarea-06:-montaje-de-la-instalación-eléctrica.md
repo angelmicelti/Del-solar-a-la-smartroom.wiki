@@ -14,7 +14,7 @@ Finalmente, viene la fase de montaje. Para ello, me he hecho un esquema con [dra
   - [Vista del interior y de las lámparas (techo)](#vista-del-interior-y-de-las-lámparas-techo)
 * [Vídeo de funcionamiento de mi instalación](#v%C3%ADdeo-de-funcionamiento-de-mi-instalación)
 * [La conmutación hotel](#la-conmutaci%C3%B3n-hotel)
-  - [Vídeo de funcionamiento](#Vídeo)
+  - [Vídeo de funcionamiento e la conmutación hotel](#Vídeo-de-la-conmutación-hotel)
 
 ## Esquema de montaje de una instalación general
 
@@ -106,7 +106,7 @@ Les pedí que investigaran el montaje, y la información que encontraron les per
 
 Y dicho y hecho: en poco tiempo montaron el circuito con dos conmutadores y una llave de cruce, y lo hicieron funcionar. ¡La luz se podía encender y apagar desde tres puntos distintos!
 
-### Vídeo  
+### Vídeo-de-la-conmutación-hotel  
 
 
 [![Conmutación hotel](http://img.youtube.com/vi/e_vKzrodp2U/0.jpg)](http://www.youtube.com/watch?v=e_vKzrodp2U "Pulsa para ver la conmutación hotel funcionando")  
