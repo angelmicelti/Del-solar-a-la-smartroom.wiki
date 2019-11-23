@@ -106,7 +106,7 @@ Les pedí que investigaran el montaje, y la información que encontraron les per
 
 Y dicho y hecho: en poco tiempo montaron el circuito con dos conmutadores y una llave de cruce, y lo hicieron funcionar. ¡La luz se podía encender y apagar desde tres puntos distintos!
 
-### Vídeo-de-la-conmutación-hotel  
+### Vídeo de la conmutación hotel  
 
 
 [![Conmutación hotel](http://img.youtube.com/vi/e_vKzrodp2U/0.jpg)](http://www.youtube.com/watch?v=e_vKzrodp2U "Pulsa para ver la conmutación hotel funcionando")  
