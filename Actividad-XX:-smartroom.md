@@ -7,10 +7,10 @@ Cada grupo dotará a su habitación de una característica **"inteligente"** que
 * Persiana automática
 * Puerta con clave por teclado
 
+## Ideas que se pueden implementar
+* Abrir una puerta con sensor de distancia
 
-* Idea: abrir una puerta con sensor de distancia
+* Abrir una puerta con tarjetas RF ID
 
-* Idea: abrir una puerta con tarjetas RF ID
-
-* Idea: un sensor HC sr04 detecta la presencia de una persona y activa un lector RF id. Sería un mecanismo de doble seguridad si el sensor HC sr04 no activado el lector no se podrá acceder de ninguna manera a la habitación
+* Un sensor HC sr04 detecta la presencia de una persona y activa un lector RF id. Sería un mecanismo de doble seguridad si el sensor HC sr04 no activado el lector no se podrá acceder de ninguna manera a la habitación
 Lo mismo con sensor de infrarrojos
