@@ -12,5 +12,5 @@ Cada grupo dotará a su habitación de una característica **"inteligente"** que
 
 * Abrir una puerta con tarjetas RFID
 
-* Un sensor HC-SR04 detecta la presencia de una persona y activa un lector RFID. Sería un mecanismo de doble seguridad si el sensor HC-SR04 no activado el lector no se podrá acceder de ninguna manera a la habitación
-Lo mismo con sensor de infrarrojos.
+* Un sensor HC-SR04 detecta la presencia de una persona y activa un lector RFID. Éste permite el acceso a la persona con su tarjeta personal.  
+* Lo mismo con sensor de infrarrojos.
