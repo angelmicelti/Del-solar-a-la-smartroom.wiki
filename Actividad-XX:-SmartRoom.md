@@ -14,3 +14,4 @@ Cada grupo dotará a su habitación de una característica **"inteligente"** que
 
 * Un sensor HC-SR04 detecta la presencia de una persona y activa un lector RFID. Éste permite el acceso a la persona con su tarjeta personal.  
 * Lo mismo con sensor de infrarrojos.
+* Encender el alumbrado desde un móvil utilizando conexión de datos.
