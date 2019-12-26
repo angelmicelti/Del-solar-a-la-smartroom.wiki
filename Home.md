@@ -18,5 +18,5 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ### [Actividad 04: construcción de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-04:-construcci%C3%B3n-de-la-habitaci%C3%B3n).  
 ### [Actividad 05 (QCAD3): plano de la instalación eléctrica de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-05:-plano-de-la-instalaci%C3%B3n-el%C3%A9ctrica).
 ### [Actividad 06: montaje de la instalación eléctrica](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-06:-montaje-de-la-instalaci%C3%B3n-el%C3%A9ctrica).
-### [Actividad 07: luz automática](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wik/Actividad-07:-luz-autom%C3%A1tica)  
+### [Actividad 07: luz automática](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07:-luz-autom%C3%A1tica)  
 ### [Actividad 09: llave digital](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-llave-digital)
