@@ -16,10 +16,10 @@ Es sencillo, un circuito en el que se produzca la conexión o desconexión de al
 ### Polarización de un LED
 #### Esquema en LiveWire
 #### Simulación en TinkerCAD
-### Detector de luz con indicación por bombilla
+### Detector de luz con indicación por LED
 #### Esquema en LiveWire
 #### Simulación en TinkerCAD
-### Detector de oscuridad con indicación por bombilla
+### Detector de oscuridad con indicación por LED
 #### Esquema en LiveWire
 #### Simulación en TinkerCAD
 ### Detector de luz con relé
