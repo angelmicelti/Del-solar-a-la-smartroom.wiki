@@ -6,15 +6,21 @@ Es sencillo, un circuito en el que se produzca la conexión o desconexión de al
 
 ## Simulación en Crocodile Technology o Livewire  
 
-### Dividir de tensión
+### Divisor de tensión
+#### Esquema en LiveWire
 #### Simulación en TinkerCAD
 ### Polarización de un LED
+#### Esquema en LiveWire
 #### Simulación en TinkerCAD
 ### Detector de luz con indicación por bombilla
+#### Esquema en LiveWire
 #### Simulación en TinkerCAD
 ### Detector de oscuridad con indicación por bombilla
+#### Esquema en LiveWire
 #### Simulación en TinkerCAD
 ### Detector de luz con relé
+#### Esquema en LiveWire
 #### Simulación en TinkerCAD
 ### Detector de oscuridad con relé
+#### Esquema en LiveWire
 #### Simulación en TinkerCAD
