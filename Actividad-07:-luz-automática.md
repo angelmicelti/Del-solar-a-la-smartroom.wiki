@@ -9,6 +9,8 @@ Antes de llegar a él, vamos a pasar por unos circuitos más sencillos, pero muy
 Es sencillo, un circuito en el que se produzca la conexión o desconexión de algún elemento cuando las condiciones de luz o bien de oscuridad cambien.
 
 ## Circuitos  
+Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el siguiente esquema:
+![Secuenciación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/circuito1.png)
 
 ### Divisor de tensión
 #### Esquema en LiveWire
