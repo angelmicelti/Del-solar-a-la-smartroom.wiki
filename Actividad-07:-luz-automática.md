@@ -18,6 +18,9 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 ### Polarización de un LED
 #### Esquema en LiveWire
 #### Simulación en TinkerCAD
+### Polarización de un LED y añadimos un pulsador
+#### Esquema en LiveWire
+#### Simulación en TinkerCAD
 ### Detector de luz con indicación por LED
 #### Esquema en LiveWire
 #### Simulación en TinkerCAD
