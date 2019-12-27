@@ -1,1 +1,1 @@
-Consigue que ti habitación tenga una luz que funcione en dos modos: automático y manual
+Consigue que tu habitación tenga una luz que funcione en dos modos: automático y manual
