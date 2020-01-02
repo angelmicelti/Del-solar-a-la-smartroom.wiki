@@ -10,7 +10,7 @@ Es sencillo, un circuito en el que se produzca la conexión o desconexión de al
 
 ## Circuitos  
 Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el siguiente esquema:
-![Secuenciación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/circuito1.png)
+![Secuenciación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/circuito1.png "Recorrido de aprendizaje")
 
 ### Divisor de tensión
 #### Esquema en LiveWire
