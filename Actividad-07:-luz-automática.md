@@ -14,12 +14,15 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 
 ### Divisor de tensión
 #### Esquema en LiveWire
+![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DT1.png "Montaje en LiveWire")
 #### Simulación en TinkerCAD
 ### Polarización de un LED
 #### Esquema en LiveWire
+![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED.png "Montaje de un LED")
 #### Simulación en TinkerCAD
 ### Polarización de un LED y añadimos un pulsador
 #### Esquema en LiveWire
+![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED_Int.png "Montaje de un LED con interruptor")
 #### Simulación en TinkerCAD
 ### Detector de luz con indicación por LED
 #### Esquema en LiveWire
