@@ -17,6 +17,11 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 ![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DT1.png "Montaje en LiveWire")
 #### Simulación en TinkerCAD
 
+### Divisor de tensión con potenciómetro
+#### Esquema en LiveWire
+![Divisor de tensión con potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDRPot.png)
+#### Simulación en TinkerCAD
+
 ### Divisor de tensión con LDR
 ### Esquema en LiveWire
 ![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDR.png)
