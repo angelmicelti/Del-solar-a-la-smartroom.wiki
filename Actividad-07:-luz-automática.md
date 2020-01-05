@@ -12,10 +12,16 @@ Es sencillo, un circuito en el que se produzca la conexión o desconexión de al
 Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el siguiente esquema:
 ![Secuenciación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/circuito1.png "Recorrido de aprendizaje")
 
-### Divisor de tensión
+### Divisor de tensión con dos resistencias
 #### Esquema en LiveWire
 ![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DT1.png "Montaje en LiveWire")
 #### Simulación en TinkerCAD
+
+### Divisor de tensión con LDR
+### Esquema en LiveWire
+![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDR.png)
+#### Simulación en TinkerCAD
+
 ### Polarización de un LED
 #### Esquema en LiveWire
 ![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED.png "Montaje de un LED")
