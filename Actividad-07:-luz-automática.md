@@ -12,38 +12,63 @@ Es sencillo, un circuito en el que se produzca la conexión o desconexión de al
 Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el siguiente esquema:
 ![Secuenciación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/circuito1.png "Recorrido de aprendizaje")
 
+---
+
 ### Divisor de tensión con dos resistencias
 #### Esquema en LiveWire
 ![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DT1.png "Montaje en LiveWire")
 #### Simulación en TinkerCAD
 
-### Divisor de tensión con potenciómetro
+---
+
+### Divisor de tensión con resistencia y potenciómetro
 #### Esquema en LiveWire
 ![Divisor de tensión con potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDRPot.png)
 #### Simulación en TinkerCAD
+---
 
-### Divisor de tensión con LDR
+### Divisor de tensión con resistencia y LDR
 ### Esquema en LiveWire
 ![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDR.png)
 #### Simulación en TinkerCAD
+
+---
 
 ### Polarización de un LED
 #### Esquema en LiveWire
 ![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED.png "Montaje de un LED")
 #### Simulación en TinkerCAD
+
+---
 ### Polarización de un LED y añadimos un pulsador
 #### Esquema en LiveWire
 ![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED_Int.png "Montaje de un LED con interruptor")
 #### Simulación en TinkerCAD
+
+---
+
+
 ### Detector de luz con indicación por LED
 #### Esquema en LiveWire
 #### Simulación en TinkerCAD
+
+---
 ### Detector de oscuridad con indicación por LED
 #### Esquema en LiveWire
 #### Simulación en TinkerCAD
+
+---
+
+
 ### Detector de luz con relé
 #### Esquema en LiveWire
 #### Simulación en TinkerCAD
+
+---
+
+
 ### Detector de oscuridad con relé
 #### Esquema en LiveWire
 #### Simulación en TinkerCAD
+
+--
