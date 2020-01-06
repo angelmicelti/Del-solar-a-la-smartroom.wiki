@@ -23,13 +23,20 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 
 ### Divisor de tensión con resistencia y potenciómetro
 #### Esquema en LiveWire
-![Divisor de tensión con potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDRPot.png)
+![Divisor de tensión con potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTPot.png)
 #### Simulación en TinkerCAD
 ---
 
 ### Divisor de tensión con resistencia y LDR
 ### Esquema en LiveWire
 ![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDR.png)
+#### Simulación en TinkerCAD
+
+---
+
+### Divisor de tensión con potenciómetro y LDR
+### Esquema en LiveWire
+![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDRPot.png)
 #### Simulación en TinkerCAD
 
 ---
