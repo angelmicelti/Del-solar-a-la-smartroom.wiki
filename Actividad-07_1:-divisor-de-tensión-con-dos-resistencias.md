@@ -1,8 +1,12 @@
-## Divisor de tensión con dos resistencias
-### Esquema en LiveWire
+## Esquema en LiveWire
 ![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DT1.png "Montaje en LiveWire")
 
-### Más información sobre el divisor de tensión:
+## Más información sobre el divisor de tensión:
+
+[![Divisor de tensión (I)](http://img.youtube.com/vi/7yNtVch-vUo/0.jpg)](http://www.youtube.com/watch?v=7yNtVch-vUo "Pulsa 
+para ver el primer vídeo sobre el DT")  
+[![Divisor de tensión (II)](http://img.youtube.com/vi/WUsNm6QwAAo/0.jpg)](http://www.youtube.com/watch?v=WUsNm6QwAAo "Pulsa para ver el segundo vídeo sobre el DT")  
+[![Divisor de tensión (III)](http://img.youtube.com/vi/wjtTCq8Jx8g/0.jpg)](http://www.youtube.com/watch?v=wjtTCq8Jx8g "Pulsa para ver el tercer vídeo sobre el DT")  
 
 
 ### Simulación en TinkerCAD
