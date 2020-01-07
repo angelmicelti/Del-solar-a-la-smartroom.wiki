@@ -57,3 +57,5 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 #### Simulación en TinkerCAD
 
 --
+
+## TO-DO: añadir temporización o retardo
