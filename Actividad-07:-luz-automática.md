@@ -14,10 +14,6 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 
 ---
 
-### Divisor de tensión con dos resistencias
-#### Esquema en LiveWire
-![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DT1.png "Montaje en LiveWire")
-#### Simulación en TinkerCAD
 
 ---
 
