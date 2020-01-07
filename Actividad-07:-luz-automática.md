@@ -12,28 +12,10 @@ Es sencillo, un circuito en el que se produzca la conexión o desconexión de al
 Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el siguiente esquema:
 ![Secuenciación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/circuito1.png "Recorrido de aprendizaje")
 
----
-
-
----
-
-### Divisor de tensión con resistencia y potenciómetro
-#### Esquema en LiveWire
-![Divisor de tensión con potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTPot.png)
-#### Simulación en TinkerCAD
----
-
-### Divisor de tensión con resistencia y LDR
-### Esquema en LiveWire
-![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDR.png)
-#### Simulación en TinkerCAD
-
----
-
-### Divisor de tensión con potenciómetro y LDR
-### Esquema en LiveWire
-![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDRPot.png)
-#### Simulación en TinkerCAD
+### [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
+### [Divisor de tensión con resistencia y potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_2:-divisor-de-tensi%C3%B3n-con-resistencia-y-potenci%C3%B3metro)
+### [Divisor de tensión con resistencia y LDR](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_3:-divisor-de-tensi%C3%B3n-con-potenci%C3%B3metro-y-LDR)
+### [Divisor de tensión con potenciómetro y LDR](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_4:-divisor-de-tensi%C3%B3n-con-potenci%C3%B3metro-y-LDR)
 
 ---
 
