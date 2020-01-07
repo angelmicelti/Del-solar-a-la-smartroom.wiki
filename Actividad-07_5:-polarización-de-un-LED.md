@@ -1,6 +1,6 @@
-# Polarización directa: esquema en LiveWire
+# LED en polarización directa: esquema en LiveWire
 ![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LEDd.png "Polarización directa de un LED")  
-# Polarización inversa: esquema en LiveWire.
+# LED en polarización inversa: esquema en LiveWire.
 ![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LEDi.png "Polarización directa de un LED")  
 
 
