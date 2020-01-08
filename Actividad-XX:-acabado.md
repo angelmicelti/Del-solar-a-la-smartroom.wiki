@@ -1,3 +1,3 @@
 Partimos de esta propuesta.
 
-# TO-DO
+Daremos un acabado más o menos homogéneo a todas las habitaciones de la vivienda.
