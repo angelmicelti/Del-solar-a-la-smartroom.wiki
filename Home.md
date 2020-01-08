@@ -19,4 +19,16 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ### [Actividad 05 (QCAD3): plano de la instalación eléctrica de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-05:-plano-de-la-instalaci%C3%B3n-el%C3%A9ctrica).
 ### [Actividad 06: montaje de la instalación eléctrica](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-06:-montaje-de-la-instalaci%C3%B3n-el%C3%A9ctrica).
 ### [Actividad 07: luz automática](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07:-luz-autom%C3%A1tica)  
+  -  [Act 07_1: Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
+  -  [Act 07_2: Divisor de tensión con resistencia y potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_2:-divisor-de-tensi%C3%B3n-con-resistencia-y-potenci%C3%B3metro)
+  -  [Act 07_3: Divisor de tensión con resistencia y LDR](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_3:-divisor-de-tensi%C3%B3n-con-resistencia-y-LDR)
+  -  [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
+  -  [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
+  -  [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
+  -  [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
+  -  [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
+  -  [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
+  -  [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
+
+     
 ### [Actividad 09: llave digital](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-llave-digital)
