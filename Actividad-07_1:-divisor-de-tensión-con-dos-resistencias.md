@@ -9,5 +9,5 @@ para ver el primer vídeo sobre el DT")
 [![Divisor de tensión (III)](http://img.youtube.com/vi/wjtTCq8Jx8g/0.jpg)](http://www.youtube.com/watch?v=wjtTCq8Jx8g "Pulsa para ver el tercer vídeo sobre el DT")  
 
 
-### Simulación en TinkerCAD
-Ahora te toca a ti: haz el montaje en TinkerCAD y envía el resultado al profesor a través de Classroom.
+# Simulación en [TinkerCAD](www.tinkercad.com)
+Ahora te toca a ti: haz el montaje en [TinkerCAD](www.tinkercad.com) y envía el resultado al profesor a través de Classroom.
