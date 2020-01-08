@@ -12,6 +12,10 @@ Es sencillo, un circuito en el que se produzca la conexión o desconexión de al
 Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el siguiente esquema:
 ![Secuenciación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/circuito1.png "Recorrido de aprendizaje")
 
+---
+
+### Divisor de tensión
+
 ### [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
 ### [Divisor de tensión con resistencia y potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_2:-divisor-de-tensi%C3%B3n-con-resistencia-y-potenci%C3%B3metro)
 ### [Divisor de tensión con resistencia y LDR](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_3:-divisor-de-tensi%C3%B3n-con-potenci%C3%B3metro-y-LDR)
@@ -19,15 +23,15 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 
 ---
 
-### Polarización de un LED
-#### Esquema en LiveWire
-![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED.png "Montaje de un LED")
-#### Simulación en TinkerCAD
+### [Montaje de un LED en polarización directa](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LEDd.png "Montaje de un LED")
+
 
 ---
 ### Polarización de un LED y añadimos un pulsador
 #### Esquema en LiveWire
-![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED_Int.png "Montaje de un LED con interruptor")
+[Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED_Int.png)
+
+
 #### Simulación en TinkerCAD
 
 ---
