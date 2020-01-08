@@ -5,4 +5,9 @@ Observa la animación, y comprueba lo siguiente:
 ![Detector de luz con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DetLuzLED.gif "Detector de luz por indicación por LED")  
 
 # Detector de oscuridad con indicación por LED
+
+Este circuito funciona a la inversa que el anterior. Fíjate que lo hemos conseguido simplemente invirtiendo las posiciones de la LDR y del potenciómetro.
+- Cuando sobre la LDR incide mucha luz, el LED indicador estará apagado.
+- Cuando a la LDR llega poca luz, el LED indicador estará encendido.
+![Detector de luz con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-
 ![Detector de oscuridad con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DetOscLED.gif "Detector de oscuridad con indicación por LED")  
