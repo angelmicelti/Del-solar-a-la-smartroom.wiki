@@ -28,7 +28,10 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
   -  [Act 07_6: encendido y apagado de un LED con un pulsador](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_6:-encendido-y-apagado-de-un-LED-con-un-pulsador)
   -  [Act 07_7: detectores de luz y oscuridad con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_7:-detectores-de-luz-y-oscuridad-con-indicaci%C3%B3n-por-LED)
   -  [Act 07_8: relé accionado por luz o por oscuridad](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_8:-rel%C3%A9-accionado-por-luz-o-por-oscuridad)
-  -  [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
 
-     
+### [Actividad 08: automatiza la luz de tu habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-08:-automatiza-la-luz-de-tu-habitaci%C3%B3n)  
+
+
 ### [Actividad 09: llave digital](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-llave-digital)
+
+---
