@@ -22,17 +22,10 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 ### [Divisor de tensión con potenciómetro y LDR](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_4:-divisor-de-tensi%C3%B3n-con-potenci%C3%B3metro-y-LDR)
 
 ---
+### Polarización de un LED
+### [LED en polarización directa](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_5:-polarizaci%C3%B3n-de-un-LED)
+### [Encendido y apagado de un LED con un pulsador](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_6:-encendido-y-apagado-de-un-LED-con-un-pulsador)
 
-### [Montaje de un LED en polarización directa](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LEDd.png "Montaje de un LED")
-
-
----
-### Polarización de un LED y añadimos un pulsador
-#### Esquema en LiveWire
-[Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED_Int.png)
-
-
-#### Simulación en TinkerCAD
 
 ---
 
