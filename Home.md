@@ -26,8 +26,7 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
   -  [Act 07_4: divisor de tensión con potenciómetro y LDR](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_4:-divisor-de-tensi%C3%B3n-con-potenci%C3%B3metro-y-LDR)
   -  [Act 07_5: polarización de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_5:-polarizaci%C3%B3n-de-un-LED)
   -  [Act 07_6: encendido y apagado de un LED con un pulsador](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_6:-encendido-y-apagado-de-un-LED-con-un-pulsador)
-  -  [Act 07_7: detector de luz con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_7:-detector-de-luz-con-indicaci%C3%B3n-por-LED)
-  -  [Act 07_8: detector de oscuridad con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_8:-detector-de-oscuridad-con-indicaci%C3%B3n-por-LED)
+  -  [Act 07_7: detectores de luz y oscuridad con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_7:-detectores-de-luz-y-oscuridad-con-indicaci%C3%B3n-por-LED)
   -  [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
   -  [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
 
