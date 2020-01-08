@@ -35,3 +35,5 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ### [Actividad 09: llave digital](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-llave-digital)
 
 ---
+
+### [Actividad XX: acabado](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-acabado)
