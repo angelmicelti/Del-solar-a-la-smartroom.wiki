@@ -23,7 +23,7 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 
 ---
 ### Polarización de un LED
-### [LED en polarización directa](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_5:-polarizaci%C3%B3n-de-un-LED)
+### [LED en polarización directa e inversa. Polarización de un diodo convencional](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_5:-polarizaci%C3%B3n-de-un-LED)
 ### [Encendido y apagado de un LED con un pulsador](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_6:-encendido-y-apagado-de-un-LED-con-un-pulsador)
 
 
