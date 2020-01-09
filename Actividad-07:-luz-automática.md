@@ -30,10 +30,10 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 ---
 ## _Detectores de luz y oscuridad_
 
-### Detector de luz con indicación por LED
-### Detector de oscuridad con indicación por LED
-### Detector de luz con relé
-### Detector de oscuridad con relé
+### [Detector de luz con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_7:-detectores-de-luz-y-oscuridad-con-indicaci%C3%B3n-por-LED#detector-de-luz-con-indicaci%C3%B3n-por-led)
+### [Detector de oscuridad con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_7:-detectores-de-luz-y-oscuridad-con-indicaci%C3%B3n-por-LED#detector-de-oscuridad-con-indicaci%C3%B3n-por-led)
+### [Detector de luz con relé](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_8:-rel%C3%A9-accionado-por-luz-o-por-oscuridad#rel%C3%A9-accionado-por-luminosidad)
+### [Detector de oscuridad con relé](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_8:-rel%C3%A9-accionado-por-luz-o-por-oscuridad#rel%C3%A9-accionado-por-oscuridad)
 
 ---
 
