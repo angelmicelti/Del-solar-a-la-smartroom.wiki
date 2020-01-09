@@ -1,11 +1,19 @@
 # Encendido de un LED con pulsador: esquema en LiveWire
 ![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED_Puls.png "Montaje de un LED con pulsador")  
 
+Podemos ver el funcionamiento en la siguiente animación:  
+
+
+![Funcionamiento del LED con un pulsador](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED_Puls.gif "Funcionamiento del LED con pulsador")  
+
 # Encendido de un LED con interruptor: esquema en LiveWire
 
 El montaje con un interruptor sería totalmente análogo:  
 
 ![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED_Int.png "Montaje de un LED con pulsador")  
+
+
+![Montaje de un LED con interruptor](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LED_Int.gif "Funcionamiento de un LED con interruptor")  
 
 # Simulación en TinkerCAD
 
