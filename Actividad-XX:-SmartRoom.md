@@ -1,4 +1,4 @@
-# TO-DO
+# De momento, en fase de *brainstorming*
 
 Cada grupo dotará a su habitación de una característica **"inteligente"** que, lógicamente, tiene que estar relacionada con la temática de la habitación de la que estamos hablando.  
 
