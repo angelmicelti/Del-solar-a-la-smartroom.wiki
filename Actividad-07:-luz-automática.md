@@ -16,24 +16,24 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 
 ## _Divisor de tensión_
 
-### [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_1:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
-### [Divisor de tensión con resistencia y potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_2:-divisor-de-tensi%C3%B3n-con-resistencia-y-potenci%C3%B3metro)
-### [Divisor de tensión con resistencia y LDR](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_3:-divisor-de-tensi%C3%B3n-con-potenci%C3%B3metro-y-LDR)
-### [Divisor de tensión con potenciómetro y LDR](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_4:-divisor-de-tensi%C3%B3n-con-potenci%C3%B3metro-y-LDR)
+### [Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_01:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
+### [Divisor de tensión con resistencia y potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_02:-divisor-de-tensi%C3%B3n-con-resistencia-y-potenci%C3%B3metro)
+### [Divisor de tensión con resistencia y LDR](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_03:-divisor-de-tensi%C3%B3n-con-potenci%C3%B3metro-y-LDR)
+### [Divisor de tensión con potenciómetro y LDR](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_04:-divisor-de-tensi%C3%B3n-con-potenci%C3%B3metro-y-LDR)
 
 ---
 ## _Polarización de un LED_
-### [LED en polarización directa e inversa. Polarización de un diodo convencional](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_5:-polarizaci%C3%B3n-de-un-LED)
-### [Encendido y apagado de un LED con un pulsador](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_6:-encendido-y-apagado-de-un-LED-con-un-pulsador)
+### [LED en polarización directa e inversa. Polarización de un diodo convencional](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_05:-polarizaci%C3%B3n-de-un-LED)
+### [Encendido y apagado de un LED con un pulsador](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_06:-encendido-y-apagado-de-un-LED-con-un-pulsador)
 
 
 ---
 ## _Detectores de luz y oscuridad_
 
-### [Detector de luz con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_7:-detectores-de-luz-y-oscuridad-con-indicaci%C3%B3n-por-LED#detector-de-luz-con-indicaci%C3%B3n-por-led)
-### [Detector de oscuridad con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_7:-detectores-de-luz-y-oscuridad-con-indicaci%C3%B3n-por-LED#detector-de-oscuridad-con-indicaci%C3%B3n-por-led)
-### [Detector de luz con relé](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_8:-rel%C3%A9-accionado-por-luz-o-por-oscuridad#rel%C3%A9-accionado-por-luminosidad)
-### [Detector de oscuridad con relé](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_8:-rel%C3%A9-accionado-por-luz-o-por-oscuridad#rel%C3%A9-accionado-por-oscuridad)
+### [Detector de luz con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_07:-detectores-de-luz-y-oscuridad-con-indicaci%C3%B3n-por-LED#detector-de-luz-con-indicaci%C3%B3n-por-led)
+### [Detector de oscuridad con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_07:-detectores-de-luz-y-oscuridad-con-indicaci%C3%B3n-por-LED#detector-de-oscuridad-con-indicaci%C3%B3n-por-led)
+### [Detector de luz con relé](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_08:-rel%C3%A9-accionado-por-luz-o-por-oscuridad#rel%C3%A9-accionado-por-luminosidad)
+### [Detector de oscuridad con relé](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_08:-rel%C3%A9-accionado-por-luz-o-por-oscuridad#rel%C3%A9-accionado-por-oscuridad)
 
 ---
 
