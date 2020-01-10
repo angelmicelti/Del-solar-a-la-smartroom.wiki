@@ -10,3 +10,7 @@ Este circuito funciona a la inversa que el anterior. Fíjate que lo hemos conseg
 - Cuando sobre la LDR incide mucha luz, el LED indicador estará apagado.
 - Cuando a la LDR llega poca luz, el LED indicador estará encendido.
 ![Detector de oscuridad con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DetOscLED.gif "Detector de oscuridad con indicación por LED")  
+
+# Simulación en [TinkerCAD](www.tinkercad.com)
+Ahora te toca a ti: haz el montaje en [TinkerCAD](www.tinkercad.com) y envía el resultado al profesor a través de [Google Classroom](https://classroom.google.com).
+
