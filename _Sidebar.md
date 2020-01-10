@@ -11,8 +11,8 @@
 ## Actividad 6 
 
 ## Actividad 7 
-    * Actividad 7.1.
-    * Actividad 7.2.
+* Actividad 7.1.
+* Actividad 7.2.
     ### Actividad 7.3.
     ### Actividad 7.4.
     ### Actividad 7.5.
