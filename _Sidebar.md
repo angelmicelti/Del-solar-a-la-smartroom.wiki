@@ -10,14 +10,14 @@
 
 ## [Actividad 6](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-06:-montaje-de-la-instalaci%C3%B3n-el%C3%A9ctrica) 
 
-## [Actividad 7](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07:-luz-autom%C3%A1tica)
-* Actividad 7.1.
+## [Actividad 7](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07:-luz-autom%C3%A1tica)  
+* Actividad 7.1
 * Actividad 7.2.
-    ### Actividad 7.3.
-    ### Actividad 7.4.
-    ### Actividad 7.5.
-    ### Actividad 7.6.
-    ### Actividad 7.7.
-    ### Actividad 7.8.
+* Actividad 7.3
+* Actividad 7.4
+* Actividad 7.5
+* Actividad 7.6
+* Actividad 7.7
+* Actividad 7.8
 
 ## Actividad 8 
