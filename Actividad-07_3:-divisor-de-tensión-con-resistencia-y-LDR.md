@@ -2,5 +2,5 @@
 ![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDR.png)  
 
 
-# Simulación en TinkerCAD
-Ahora te toca a ti: haz el montaje en TinkerCAD y envía el resultado al profesor a través de Classroom.
+# Simulación en [TinkerCAD](www.tinkercad.com)
+Ahora te toca a ti: haz el montaje en [TinkerCAD](www.tinkercad.com) y envía el resultado al profesor a través de Classroom.
