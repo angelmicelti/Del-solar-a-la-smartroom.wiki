@@ -11,13 +11,14 @@
 ## [Actividad 6](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-06:-montaje-de-la-instalaci%C3%B3n-el%C3%A9ctrica) 
 
 ## [Actividad 7](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07:-luz-autom%C3%A1tica)  
-* Actividad 7.1
-* Actividad 7.2.
-* Actividad 7.3
-* Actividad 7.4
-* Actividad 7.5
-* Actividad 7.6
-* Actividad 7.7
-* Actividad 7.8
+* [Actividad 7.1](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_01:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
+* [Actividad 7.2](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_02:-divisor-de-tensi%C3%B3n-con-resistencia-y-potenci%C3%B3metro)
+* [Actividad 7.3](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_03:-divisor-de-tensi%C3%B3n-con-resistencia-y-LDR)
+* [Actividad 7.4](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_04:-divisor-de-tensi%C3%B3n-con-potenci%C3%B3metro-y-LDR)
+* [Actividad 7.5](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_05:-polarizaci%C3%B3n-de-un-LED)
+* [Actividad 7.6](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_06:-encendido-y-apagado-de-un-LED-con-un-pulsador)
+* [Actividad 7.7](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_07:-detectores-de-luz-y-oscuridad-con-indicaci%C3%B3n-por-LED)
+* [Actividad 7.8](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_08:-rel%C3%A9-accionado-por-luz-o-por-oscuridad)
 
-## Actividad 8 
+## [Actividad 8](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-08:-automatiza-la-luz-de-tu-habitaci%C3%B3n)
+## [Actividad 9](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-llave-digital)
