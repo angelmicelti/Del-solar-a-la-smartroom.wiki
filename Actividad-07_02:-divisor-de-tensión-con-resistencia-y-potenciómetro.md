@@ -1,5 +1,8 @@
-## Esquema en LiveWire
+# Esquema en LiveWire
 ![Divisor de tensión con potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTPot.png "Montaje de un divisor de tensión con resistencia y potenciómetro")  
+
+## Animación del funcionamiento
+![Divisor de tensión con potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTPot.gif "Montaje de un divisor de tensión con resistencia y potenciómetro")  
 
 
 # Simulación en [TinkerCAD](www.tinkercad.com)
