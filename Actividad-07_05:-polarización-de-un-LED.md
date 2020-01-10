@@ -15,4 +15,5 @@
 ---
 
 
-## Simulación en TinkerCAD
+# Simulación en [TinkerCAD](www.tinkercad.com)
+Ahora te toca a ti: haz el montaje en [TinkerCAD](www.tinkercad.com) y envía el resultado al profesor a través de [Google Classroom](https://classroom.google.com).
