@@ -6,6 +6,7 @@ Consigue tu kit de montaje, que te suministrará el profesor:
 * Resistencias de 470 ohm, 1K8 y 2K2.
 * Pulsador NO.
 * Potenciómetro de 10 K
+* LDR
 * Transistor BC548
 * Relé
 * Diodo 1N4007
