@@ -9,6 +9,7 @@
 ## [Actividad 5](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-05:-plano-de-la-instalaci%C3%B3n-el%C3%A9ctrica)
 
 ## [Actividad 6](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-06:-montaje-de-la-instalaci%C3%B3n-el%C3%A9ctrica) 
+---
 
 ## [Actividad 7](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07:-luz-autom%C3%A1tica)  
 * [Actividad 7.1](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_01:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
@@ -22,3 +23,4 @@
 
 ## [Actividad 8](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-08:-automatiza-la-luz-de-tu-habitaci%C3%B3n)
 ## [Actividad 9](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-llave-digital)
+---
