@@ -17,5 +17,5 @@
 ![Llave de 8 bits](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea10/Llave8bitsA.png)
 
 #### Vista posterior
-![Llave de 8 bits](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea10/Llave8bitsA.png)
+![Llave de 8 bits](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea10/Llave8bitsP.png)
 ---
