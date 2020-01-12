@@ -32,8 +32,9 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 
 ### [Actividad 08: automatiza la luz de tu habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-08:-automatiza-la-luz-de-tu-habitaci%C3%B3n)  
 
-
 ### [Actividad 09: llave digital](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-llave-digital)
+
+### [Actividad 10: controla la entrada a tu habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-10:-controla-la-entrada-a-tu-habitaci%C3%B3n)
 
 ---
 ## TERCERA EVALUACIÓN
