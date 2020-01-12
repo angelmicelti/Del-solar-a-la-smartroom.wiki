@@ -1,3 +1,5 @@
+## [INICIO](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki)
+
 ## [Actividad 1](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-01:-plano-de-planta) 
 
 ## [Actividad 2](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-02:-base-de-la-maqueta) 
