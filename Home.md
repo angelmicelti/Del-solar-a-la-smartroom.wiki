@@ -11,7 +11,7 @@ Finalmente, hemos desembocado en trasladar esta última idea a **sólo una habit
 ## Propuestas de trabajo y actividades  
 En primer lugar, organizamos al alumnado en grupos de trabajo de no más de cuatro personas, mezclando ambos sexos.  
 Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener **dos tareas** (una de diseño y otra de construcción):  
- 
+## PRIMERA EVALUACIÓN
 ### [Actividad 01 (QCAD1): dibujo del plano de planta de la maqueta](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-01:-plano-de-planta)  
 ### [Actividad 02 trazado, corte y distribución de la base de la maqueta](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-02:-base-de-la-maqueta).  
 ### [Actividad 03 (QCAD2) dibujo de las piezas que formarán las paredes](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-03:-alzamiento-de-muros)  
@@ -19,6 +19,7 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ### [Actividad 05 (QCAD3): plano de la instalación eléctrica de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-05:-plano-de-la-instalaci%C3%B3n-el%C3%A9ctrica).
 ### [Actividad 06: montaje de la instalación eléctrica](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-06:-montaje-de-la-instalaci%C3%B3n-el%C3%A9ctrica).
 ---
+## SEGUNDA EVALUACIÓN
 ### [Actividad 07: luz automática](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07:-luz-autom%C3%A1tica)  
   -  [Act 07_01: Divisor de tensión con dos resistencias](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_01:-divisor-de-tensi%C3%B3n-con-dos-resistencias)
   -  [Act 07_02: Divisor de tensión con resistencia y potenciómetro](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_02:-divisor-de-tensi%C3%B3n-con-resistencia-y-potenci%C3%B3metro)
@@ -35,6 +36,7 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ### [Actividad 09: llave digital](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-llave-digital)
 
 ---
+## TERCERA EVALUACIÓN
 ### [Actividad XX: alarma y sensores](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-alarma-y-sensores)
 ### [Actividad XX: energía renovable](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-energ%C3%ADa-renovable)
 ### [Actividad XX: impresión del rótulo de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-impresi%C3%B3n-3D-del-r%C3%B3tulo)
