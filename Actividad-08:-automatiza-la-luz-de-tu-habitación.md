@@ -15,3 +15,13 @@ Consigue tu kit de montaje, que te suministrará el profesor:
 En primer lugar, monta en tu placa protoboard el circuito detector de oscuridad con indicador a LED.  
 Cuando ya veas que funciona, modifica lo que veas necesario para que conecte y desconecte la luz de tu habitación.  
 
+
+### Llave de 4 bits
+![Llave de 4 bits](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea08/Llave4bits.png)
+
+### Llave de 8 bits individual
+
+![Llave de 8 bits individual](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea08/Llave8bits_recortada.png)
+
+### Dos llaves de 8 bits sobre una placa PCB
+![Llave de 8 bits](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea08/Llave8bits.png)
