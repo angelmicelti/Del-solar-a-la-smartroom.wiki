@@ -11,6 +11,7 @@ Consigue tu kit de montaje, que te suministrará el profesor:
 * Relé
 * Diodo 1N4007
 * Cables Dupont
+* 1 cable portapilas
 
 En primer lugar, monta en tu placa protoboard el circuito detector de oscuridad con indicador a LED. Es el primer objetivo. El LED deberá estar en el interior de la habitación, consiguiendo con ello la iluminación automática que buscamos.  
    
