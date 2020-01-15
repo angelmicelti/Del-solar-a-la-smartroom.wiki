@@ -8,7 +8,11 @@ Observa la animación, y comprueba lo siguiente:
 
 Este circuito funciona a la inversa que el anterior. Fíjate que lo hemos conseguido simplemente invirtiendo las posiciones de la LDR y del potenciómetro.
 - Cuando sobre la LDR incide mucha luz, el LED indicador estará apagado.
-- Cuando a la LDR llega poca luz, el LED indicador estará encendido.
+- Cuando a la LDR llega poca luz, el LED indicador estará encendido.  
+
+Aunque en la siguiente animación nos sale correcto, puede ser que en tu montaje obtengas mayor fiabilidad cambiando el potenciómetro de 10 K por uno de 100 K.  
+
+
 ![Detector de oscuridad con indicación por LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DetOscLED.gif "Detector de oscuridad con indicación por LED")  
 
 # Simulación en [TinkerCAD](www.tinkercad.com)
