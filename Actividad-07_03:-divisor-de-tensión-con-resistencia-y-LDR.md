@@ -1,3 +1,5 @@
+### UN POCO DE TEORÍA, POR FAVOR:  [resistencias dependientes de parámetros físicos](https://angelmicelti.github.io/4ESO/EAN/resistencias_dependientes_de_parmetros_fsicos.html). Las [LDR](https://angelmicelti.github.io/4ESO/EAN/ldr_resistencias_dependientes_de_la_luz.html).  
+
 # Esquema en LiveWire
 ![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DTLDR.png)  
 
