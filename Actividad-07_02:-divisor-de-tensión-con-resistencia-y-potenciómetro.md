@@ -1,4 +1,4 @@
-### UN POCO DE TEORÍA, POR FAVOR:  [resistencias variables o potenciómetros](https://angelmicelti.github.io/4ESO/EAN/resistencias_variables_o_potencimetros.html)  
+### :cold_sweat: UN POCO DE TEORÍA, POR FAVOR:  [resistencias variables o potenciómetros](https://angelmicelti.github.io/4ESO/EAN/resistencias_variables_o_potencimetros.html) :heart_eyes:  
 
 ---
 
