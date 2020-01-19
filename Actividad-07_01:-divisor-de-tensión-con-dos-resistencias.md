@@ -1,4 +1,4 @@
-### :cold_sweat: UN POCO DE TEORÍA, POR FAVOR:  [todo sobre las resistencias](https://angelmicelti.github.io/4ESO/EAN/31_resistencias_tipos_identificacin.html):heart_eyes:  
+### :cold_sweat: UN POCO DE TEORÍA, POR FAVOR:  [todo sobre las resistencias](https://angelmicelti.github.io/4ESO/EAN/31_resistencias_tipos_identificacin.html) :heart_eyes:  
 
 ---
 
