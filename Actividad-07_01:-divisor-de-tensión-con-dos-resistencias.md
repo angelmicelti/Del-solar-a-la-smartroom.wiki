@@ -1,3 +1,6 @@
+## UN POCO DE TEORÍA, POR FAVOR:  [Apuntes sobre resistencias](https://angelmicelti.github.io/4ESO/EAN/31_resistencias_tipos_identificacin.html)  
+
+
 ## Esquema en LiveWire
 ![Esquema en LiveWire](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DT1.png "Montaje en LiveWire")
 
