@@ -1,3 +1,5 @@
+### UN POCO DE TEORÍA, POR FAVOR:  [transistores](https://angelmicelti.github.io/4ESO/EAN/34_ms_de_semiconductores_el_transistor.html).  
+---
 # Detector de luz con indicación por LED
 Observa la animación, y comprueba lo siguiente:
 - Cuando sobre la LDR incide mucha luz (nivel alto del control de luminosidad, indicada en lux), el LED indicador estará encendido.
