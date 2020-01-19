@@ -1,3 +1,8 @@
+### UN POCO DE TEORÍA, POR FAVOR:  [semiconductores](https://angelmicelti.github.io/4ESO/EAN/32_semiconductores_unin_pn_diodos.html).  
+
+* El [LED](https://angelmicelti.github.io/4ESO/EAN/led.html)
+* El [diodo convencional](https://angelmicelti.github.io/4ESO/EAN/diodo_convencional.html)
+---
 # LED en polarización directa: esquema en LiveWire
 ![Montaje de un LED](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/LEDd.png "Polarización directa de un LED")  
 # LED en polarización inversa: esquema en LiveWire.
