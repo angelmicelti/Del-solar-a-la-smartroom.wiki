@@ -1,4 +1,4 @@
-## UN POCO DE TEORÍA, POR FAVOR:  [Apuntes sobre resistencias](https://angelmicelti.github.io/4ESO/EAN/31_resistencias_tipos_identificacin.html)  
+### UN POCO DE TEORÍA, POR FAVOR:  [Apuntes sobre resistencias](https://angelmicelti.github.io/4ESO/EAN/31_resistencias_tipos_identificacin.html)  
 
 
 ## Esquema en LiveWire
