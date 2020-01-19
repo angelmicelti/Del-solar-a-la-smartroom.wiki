@@ -1,5 +1,5 @@
 Partimos de la propuesta de trabajo número 4.  
-Ahora, lo que pretendemos es introducirnos en la **electrónica analógica**. Para ello, vamos a montar un circuito **interruptor crepuscular** (sí es un clásico, pero es que funciona muy bien con el alumnado). 
+Ahora, lo que pretendemos es introducirnos en la **electrónica analógica** (apuntes en [este enlace](https://angelmicelti.github.io/4ESO/EAN/)). Para ello, vamos a montar un circuito **interruptor crepuscular** (sí es un clásico, pero es que funciona muy bien con el alumnado). 
 
 Antes de llegar a él, vamos a pasar por unos circuitos más sencillos, pero muy necesarios: divisor de tensión, circuito de polarización de un LED, diodo en polarización inversa.  
 
