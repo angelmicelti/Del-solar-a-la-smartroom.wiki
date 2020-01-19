@@ -1,4 +1,4 @@
-### UN POCO DE TEORÍA, POR FAVOR:  [semiconductores](https://angelmicelti.github.io/4ESO/EAN/32_semiconductores_unin_pn_diodos.html).  
+### :cold_sweat: UN POCO DE TEORÍA, POR FAVOR:  [semiconductores](https://angelmicelti.github.io/4ESO/EAN/32_semiconductores_unin_pn_diodos.html). :heart_eyes:  
 
 * El [LED](https://angelmicelti.github.io/4ESO/EAN/led.html)
 * El [diodo convencional](https://angelmicelti.github.io/4ESO/EAN/diodo_convencional.html)
