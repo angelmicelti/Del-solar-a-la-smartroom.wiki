@@ -1,4 +1,4 @@
-### :cold_sweat: UN POCO DE TEORÍA, POR FAVOR:  [interruptores y pulsadores](https://angelmicelti.github.io/4ESO/EAN/43rel.html). :heart_eyes:  
+### :cold_sweat: UN POCO DE TEORÍA, POR FAVOR:  [relés](https://angelmicelti.github.io/4ESO/EAN/43rel.html). :heart_eyes:  
 ---
 # Relé accionado por luminosidad
 ![Relé accionado por luminosidad](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DetLuzRele.gif "Relé accionado por luminosidad")  
