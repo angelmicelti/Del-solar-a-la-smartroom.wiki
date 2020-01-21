@@ -39,6 +39,9 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ---
 ## TERCERA EVALUACIÓN
 ### [Actividad XX: alarma y sensores](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-alarma-y-sensores)
+
+### [Actividad XX: SmartRoom](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-SmartRoom)
+
 ### [Actividad XX: energía renovable](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-energ%C3%ADa-renovable)
 ### [Actividad XX: impresión del rótulo de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-impresi%C3%B3n-3D-del-r%C3%B3tulo)
 ### [Actividad XX: acabado](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-acabado)  
