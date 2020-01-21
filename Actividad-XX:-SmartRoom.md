@@ -9,12 +9,10 @@ Cada grupo dotará a su habitación de una característica **"inteligente"** que
 
 ## Ideas que se pueden implementar
 * Abrir una puerta con sensor de distancia
-
 * Abrir una puerta con tarjetas RFID  
-
 * Abrir la puerta de la habitación con un código en un mando IR.
-
 * Un sensor HC-SR04 detecta la presencia de una persona y activa un lector RFID. Éste permite el acceso a la persona con su tarjeta personal.  
 * Lo mismo con sensor de infrarrojos.
 * Encender el alumbrado desde un móvil utilizando conexión de datos.  
 * Subir/bajar la persiana en función de la luminosidad ambiental (servo o motor DC con driver y FDC)
+* Cambiar el tono de iluminación con mando a distancia (LED RGB y mando IR).
