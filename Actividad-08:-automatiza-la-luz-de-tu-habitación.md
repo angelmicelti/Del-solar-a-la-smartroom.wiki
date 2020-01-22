@@ -3,9 +3,9 @@ Consigue que la luz de tu habitación responda a la situación de luminosidad u 
 Consigue tu kit de montaje, que te suministrará el profesor:
 * Placa protoboard
 * Diodo LED
-* Resistencias de 470 ohm, 1K8 y 2K2.
-* Pulsador NO.
-* Potenciómetro de 10 K
+* Resistencias de 470 ohm, 1K8 y 2K2
+* Pulsador NO
+* Potenciómetros de 10 y 100 K
 * LDR
 * Transistor BC548
 * Relé
