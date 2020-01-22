@@ -23,6 +23,7 @@
 * [Actividad 7.7](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_07:-detectores-de-luz-y-oscuridad-con-indicaci%C3%B3n-por-LED)
 * [Actividad 7.8](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_08:-control-de-circuitos-mediante-rel%C3%A9)
 * [Actividad 7.9](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_09:-rel%C3%A9-accionado-por-luz-o-por-oscuridad)
+* [Actividad 7.10](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_10:-temporizando,-que-es-gerundio)
 
 
 ## [Actividad 8](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-08:-automatiza-la-luz-de-tu-habitaci%C3%B3n)
