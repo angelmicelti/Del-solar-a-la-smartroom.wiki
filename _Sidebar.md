@@ -22,7 +22,7 @@
 * [Actividad 7.6](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_06:-encendido-y-apagado-de-un-LED-con-un-pulsador)
 * [Actividad 7.7](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_07:-detectores-de-luz-y-oscuridad-con-indicaci%C3%B3n-por-LED)
 * [Actividad 7.8](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_08:-control-de-circuitos-mediante-rel%C3%A9)
-* [Actividad 7.9](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_08:-rel%C3%A9-accionado-por-luz-o-por-oscuridad)
+* [Actividad 7.9](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_09:-rel%C3%A9-accionado-por-luz-o-por-oscuridad)
 
 
 ## [Actividad 8](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-08:-automatiza-la-luz-de-tu-habitaci%C3%B3n)
