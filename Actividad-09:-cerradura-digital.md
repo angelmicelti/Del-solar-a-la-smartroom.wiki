@@ -19,4 +19,9 @@ Una clave doble se puede conseguir a partir de una combinación de puertas AND y
 Por ejemplo, si queremos que nuestra llave abra en las dos posiciones, tendrán que valer las claves "1011" y "1101". Para ello basta con montar un circuito como éste:
 ![Clave única con puertas AND](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea09/CerraduraNibbleDoble.gif)  
 
-Todo el conjunto de puertas lógicas podría ser introducido en una "caja" opaca, a la que sólo llegaran cuatro cables (los que vienen de los pulsadores) y de la que saliera sólo uno (el que va al LED, que está simulando el estado de la cerradura)
+Todo el conjunto de puertas lógicas podría ser introducido en una "caja" opaca, a la que sólo llegaran cuatro cables (los que vienen de los pulsadores) y de la que saliera sólo uno (el que va al LED, que está simulando el estado de la cerradura). El resultado sería el siguiente:  
+
+
+![Cerradura "opaca"](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea09/CerraduraNibbleCaja.gif)  
+
+![Cerradura doble "opaca"](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea09/CerraduraNibbleCaja2.gif)
