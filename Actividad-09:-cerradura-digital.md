@@ -4,7 +4,7 @@ Habrás tenido muchas llaves en la mano, y las habrás usado sin darte cuenta de
 ## ¿Qué es una "llave digital"?  
 Si le echamos un poco de imaginación, podríamos ver que una llave se puede construir como una secuencia de interruptores que pueden estar a "1" (encendidos, que serían los diente de la llave) o a "0" (apagados, que serían los huecos de la llave).  
 
-![Llave](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea09/Llave.jpg "Llave con posibles bits")
+![Llave](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea09/llave.jpg "Llave con posibles bits")
 
 
 Aunque se podrán construir de múltiples otras formas, podemos hacer una **cerradura digital** con un circuito lógico que, teniendo una combinación de entrada (o más de una, según se estime oportuno), nos dé una salida "ON" si la combinación que introducimos, por ejemplo, en un registro, es correcta, y "OFF" si no lo es.  
