@@ -7,7 +7,7 @@ Si le echamos un poco de imaginación, podríamos ver que una llave se puede con
 ![Llave](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea09/llave.jpg "Llave con posibles bits")
 
 
-Aunque se podrán construir de múltiples otras formas, podemos hacer una **cerradura digital** con un circuito lógico que, teniendo una combinación de entrada (o más de una, según se estime oportuno), nos dé una salida "ON" si la combinación que introducimos, por ejemplo, en un registro, es correcta, y "OFF" si no lo es.  
+Aunque se podrá construir de muchas otras formas, podemos hacer una **cerradura digital** con un circuito lógico que, teniendo una combinación de entrada (o más de una, según se estime oportuno), nos dé una salida "ON" si la combinación que introducimos, por ejemplo, en un registro, es correcta, y "OFF" si no lo es.  
 
 La implementación de esto se realizará a partir de puertas lógicas, con circuitos integrados de la familia [74xx (TTL)](https://es.wikipedia.org/wiki/Serie_7400) ó [40xx (CMOS)](https://es.wikipedia.org/wiki/Serie_4000).  
 
