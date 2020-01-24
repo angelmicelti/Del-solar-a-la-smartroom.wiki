@@ -2,8 +2,12 @@
 Habrás tenido muchas llaves en la mano, y las habrás usado sin darte cuenta de cuál es el principio de funcionamiento. No es excesivamente complejo: unos dientes y huecos se insertan en la cerradura y producen el desplazamiento de unos pequeños cilindros que, en la combinación adecuada, provocan la apertura de un pestillo y, posteriormente, de la puerta en cuestión.
 
 ## ¿Qué es una "llave digital"?  
-Si le echamos un poco de imaginación, podríamos ver que una llave se puede construir como una secuencia de interruptores que pueden estar a "1" (encendidos, que serían los diente de la llave) o a "0" (apagados, que serían los huecos de la llave).
-Aunque se podrán construir de múltiples otras formas, podemos hacer una **llave digital** con un circuito lógico que, teniendo una combinación de entrada (o más de una, según se estime oportuno), nos dé una salida "ON".  
+Si le echamos un poco de imaginación, podríamos ver que una llave se puede construir como una secuencia de interruptores que pueden estar a "1" (encendidos, que serían los diente de la llave) o a "0" (apagados, que serían los huecos de la llave).  
+
+![Llave](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea09/Llave.jpg "Llave con posibles bits")
+
+
+Aunque se podrán construir de múltiples otras formas, podemos hacer una **cerradura digital** con un circuito lógico que, teniendo una combinación de entrada (o más de una, según se estime oportuno), nos dé una salida "ON" si la combinación que introducimos, por ejemplo, en un registro, es correcta, y "OFF" si no lo es.  
 
 La implementación de esto se realizará a partir de puertas lógicas, con circuitos integrados de la familia [74xx (TTL)](https://es.wikipedia.org/wiki/Serie_7400) ó [40xx (CMOS)](https://es.wikipedia.org/wiki/Serie_4000).  
 
