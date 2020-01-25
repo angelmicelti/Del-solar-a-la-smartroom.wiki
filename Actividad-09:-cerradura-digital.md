@@ -9,8 +9,6 @@ Si le echamos un poco de imaginación, podríamos ver que una llave se puede con
 
 Aunque se podrá construir de muchas otras formas, podríamos hacer una **cerradura digital** con un circuito lógico que, teniendo una combinación de entrada (o más de una, según se estime oportuno), nos dé una salida "ON" si la combinación que introducimos por los botones es la correcta, y "OFF" si no lo es.  
 
-La implementación de esto se realizará a partir de puertas lógicas, con circuitos integrados de la familia [74xx (TTL)](https://es.wikipedia.org/wiki/Serie_7400) ó [40xx (CMOS)](https://es.wikipedia.org/wiki/Serie_4000).  
-
 Una clave única se puede conseguir a partir de una combinación de puertas AND.  
 Por ejemplo, si tenemos cuatro pulsadores, una **clave** puede ser: primer pulsador, pulsado (1); segundo pulsador, sin pulsar (0); tercer pulsador, pulsado (1); cuarto pulsador, pulsado (1). Si agrupamos estos cuatro pulsadores formando un _nibble_, tendremos que la **clave de apertura** será 1011.  
 
@@ -31,4 +29,8 @@ CLAVE ÚNICA:
 
 CLAVE DOBLE:  
 
-![Cerradura doble "opaca"](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea09/CerraduraNibbleCaja2.gif)
+![Cerradura doble "opaca"](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea09/CerraduraNibbleCaja2.gif). 
+
+La implementación de esto se realizará a partir de puertas lógicas, con circuitos integrados de la familia [74xx (TTL)](https://es.wikipedia.org/wiki/Serie_7400) ó [40xx (CMOS)](https://es.wikipedia.org/wiki/Serie_4000).  
+
+También podríamos hacer esto con una FPGA como la [Icezum Alhambra](https://github.com/fpgawars/icezum/wiki) o la [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki). Estos dispositivos nos permiten generar circuitos digitales fácilmente y modificarlos con un sencillo editor cómo es [IceStudio](https://github.com/fpgawars/icestudio)
