@@ -1,8 +1,10 @@
-# Relé accionado por luz
+# Relé accionado por luz 
 
-Observa el circuito de la animación.
+Observa el circuito de la animación.  
 Te puede llamar la atención el **diodo** que está en paralelo con la bobina del relé, y como si estuviera en _polarización inversa_, con el cátodo apuntando al positivo de la alimentación.  
-A este montaje de le llama **flyback**, y su función es evitar que, al desconectarse el relé, la energía eléctrica almacenada en la bobina pueda estropear el transistor.
+A este montaje de le llama **flyback**, y su función es evitar que, al desconectarse el relé, la energía eléctrica almacenada en la bobina pueda estropear el transistor.  
+
+
 ![Relé accionado por luminosidad](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/DetLuzRele.gif "Relé accionado por luminosidad")  
 ---
 # Relé accionado por oscuridad
