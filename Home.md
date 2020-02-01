@@ -3,10 +3,10 @@ Desde [nuestro Departamento de Tecnología](https://tecnovilladiego.blogspot.com
 En ese sentido, trabajamos por elaborar una programación didáctica en torno a la construcción de objetos y sistemas que nos permitan alcanzar los objetivos de aprendizaje marcados con nuestro alumnado.  
 Es por ello que, desde hace unos años, venimos concretando unos proyectos que nos permiten trabajar en esa línea.  
 Surgió entonces la idea, en 4º de E.S.O., de construyir un "gran proyecto" formado por sencillos "subproyectos" que nos permitieran ir abordando los contenidos de dicho nivel. Surgieron entonces ideas como:  
-* Construcción de la maqueta de una nave industrial.
-* Construcción de la maqueta de una vivienda.
+* Construcción de la maqueta de una **nave industrial**.
+* Construcción de la **maqueta de una vivienda**.
 
-Finalmente, hemos desembocado en trasladar esta última idea a **sólo una habitación**, no por reducir la dificultad, sino por reducir la dispersión de nuestro alumnado, que llegaba un momento en que se encontraba un poco perdido, y el resultado era el abandono del proyecto.
+Finalmente, hemos desembocado en trasladar esta última idea a **sólo una habitación**, no por reducir la dificultad, sino por reducir la dispersión de nuestro alumnado, que llegaba un momento en que se encontraba un poco perdido, y el resultado era el abandono del proyecto. Eso son contar la falta de tiempo para construir en clase una maqueta tan compleja.
 
 ## Propuestas de trabajo y actividades  
 En primer lugar, organizamos al alumnado en grupos de trabajo de no más de cuatro personas, mezclando ambos sexos.  
