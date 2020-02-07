@@ -2,4 +2,6 @@
 ---
 
 
+Vamos a montar un circuito temporizado: al actuar sobre un pulsador, se encenderá la luz de la habitación, que permanecerá encendida durante un tiempo mínimo de 5 segundos.   
+
 TO-DO
