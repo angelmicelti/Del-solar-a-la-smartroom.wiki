@@ -19,3 +19,5 @@ Cuando ya veas que funciona, si te parece, y quieres conseguir más nota, modif�
 
 
 Puedes ver un ejemplo construido por vuestros compañeros hace unos años:
+
+[![Detector de luz montado sobre una protoboard](http://img.youtube.com/vi/BQLQnu1uq7s/0.jpg)](http://www.youtube.com/watch?v=BQLQnu1uq7s "Pulsa para ver el vídeo")  
