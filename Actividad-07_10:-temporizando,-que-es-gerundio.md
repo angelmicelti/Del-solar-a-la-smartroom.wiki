@@ -11,6 +11,3 @@ Podemos ver un esquema del montaje:
 Y, a continuación, el funcionamiento del mismo:  
 ![Animación del circuito temporizador](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea07/Temporizador.gif)
 
-
-
-TO-DO
