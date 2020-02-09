@@ -18,3 +18,4 @@ En primer lugar, monta en tu placa protoboard el circuito detector de oscuridad 
 Cuando ya veas que funciona, si te parece, y quieres conseguir más nota, modifícalo para que conecte y desconecte la luz de tu habitación.  
 
 
+Puedes ver un ejemplo construido por vuestros compañeros hace unos años:
