@@ -10,6 +10,12 @@ Finalmente, hemos desembocado en trasladar esta última idea a **sólo una habit
 
 ## Propuestas de trabajo y actividades  
 En primer lugar, organizamos al alumnado en grupos de trabajo de no más de cuatro personas, mezclando ambos sexos.  
+En cada grupo de trabajo proponemos los siguientes roles:
+* Portavoz
+* Responsable de herramientas.
+* Responsable de limpieza
+* Responsable de materiales
+
 Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener **dos tareas** (una de diseño y otra de construcción):  
 ## PRIMERA EVALUACIÓN
 ### [Actividad 01 (QCAD1): dibujo del plano de planta de la maqueta](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-01:-plano-de-planta)  
