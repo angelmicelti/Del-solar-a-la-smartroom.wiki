@@ -10,7 +10,7 @@ Finalmente, hemos desembocado en trasladar esta última idea a **sólo una habit
 
 ## Propuestas de trabajo y actividades  
 En primer lugar, organizamos al alumnado en grupos de trabajo de no más de cuatro personas, mezclando ambos sexos.  
-En cada grupo de trabajo proponemos los siguientes roles:
+En cada grupo de trabajo proponemos los siguientes [roles](https://docs.google.com/document/d/1goUBweRYwPqtlDJld55jWYqAPWqg1h3j7H7gyb8fvtM/edit?usp=drivesdk):
 * Portavoz
 * Responsable de herramientas.
 * Responsable de limpieza
