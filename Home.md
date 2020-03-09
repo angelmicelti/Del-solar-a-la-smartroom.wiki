@@ -6,7 +6,7 @@ Surgió entonces la idea, en 4º de E.S.O., de construyir un "gran proyecto" for
 * Construcción de la maqueta de una **nave industrial**.
 * Construcción de la **maqueta de una vivienda**.
 
-Finalmente, hemos desembocado en trasladar esta última idea a **sólo una habitación**, no por reducir la dificultad, sino por reducir la dispersión de nuestro alumnado, que llegaba un momento en que se encontraba un poco perdido, y el resultado era el abandono del proyecto. Eso son contar la falta de tiempo para construir en clase una maqueta tan compleja.
+Finalmente, hemos desembocado en trasladar esta última idea a **sólo una habitación**, no por reducir la dificultad, sino por reducir la dispersión de nuestro alumnado, que llegaba un momento en que se encontraba un poco perdido, y el resultado era el abandono del proyecto. Eso sin contar la falta de tiempo para construir en clase una maqueta tan compleja.
 
 ## Propuestas de trabajo y actividades  
 En primer lugar, organizamos al alumnado en grupos de trabajo de no más de cuatro personas, mezclando ambos sexos.  
