@@ -16,3 +16,4 @@ Cada grupo dotará a su habitación de una característica **"inteligente"** que
 * Encender el alumbrado desde un móvil utilizando conexión de datos.  
 * Subir/bajar la persiana en función de la luminosidad ambiental (servo o motor DC con driver y FDC)
 * Cambiar el tono de iluminación con mando a distancia (LED RGB y mando IR).
+* Enciende y apaga la iluminación de tu casa con Google Voice, utilizando un relé.
