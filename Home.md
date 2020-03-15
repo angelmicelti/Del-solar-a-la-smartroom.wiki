@@ -1,5 +1,5 @@
 # Introducción
-Desde [nuestro Departamento de Tecnología](https://tecnovilladiego.blogspot.com/) tenemos el convencimiento de que es fundamental que el alumnado aprenda haciendo.  
+Desde [nuestro **Departamento de Tecnología**](https://tecnovilladiego.blogspot.com/) tenemos el convencimiento de que es fundamental que el alumnado aprenda haciendo.  
 En ese sentido, trabajamos por elaborar una programación didáctica en torno a la construcción de objetos y sistemas que nos permitan alcanzar los objetivos de aprendizaje marcados con nuestro alumnado.  
 Es por ello que, desde hace unos años, venimos concretando unos proyectos que nos permiten trabajar en esa línea.  
 Surgió entonces la idea, en 4º de E.S.O., de construyir un "gran proyecto" formado por sencillos "subproyectos" que nos permitieran ir abordando los contenidos de dicho nivel. Surgieron entonces ideas como:  
