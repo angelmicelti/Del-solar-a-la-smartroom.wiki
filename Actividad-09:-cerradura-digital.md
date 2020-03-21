@@ -33,4 +33,4 @@ CLAVE DOBLE:
 
 La implementación de esto se realizará a partir de puertas lógicas, con circuitos integrados de la familia [74xx (TTL)](https://es.wikipedia.org/wiki/Serie_7400) ó [40xx (CMOS)](https://es.wikipedia.org/wiki/Serie_4000).  
 
-También podríamos implementar esto con una FPGA como la [Icezum Alhambra](https://github.com/fpgawars/icezum/wiki) o la [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki). Estos dispositivos nos permiten generar circuitos digitales fácilmente y modificarlos con un sencillo editor cómo es [IceStudio](https://github.com/fpgawars/icestudio). Además, podemos conectar directamente a ellos sensores y actuadores son necesidad de drivers.
+También podríamos implementar esto con una FPGA como la [Icezum Alhambra](https://github.com/fpgawars/icezum/wiki) o la [Alhambra II](https://github.com/FPGAwars/Alhambra-II-FPGA/wiki). Estos dispositivos nos permiten generar circuitos digitales fácilmente y modificarlos con un sencillo editor cómo es [IceStudio](https://github.com/fpgawars/icestudio). Además, podemos conectar directamente a ellos sensores y actuadores sin necesidad de drivers.
