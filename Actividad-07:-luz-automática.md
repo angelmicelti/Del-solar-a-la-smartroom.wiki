@@ -38,3 +38,5 @@ Seguiremos un esquema de aprendizaje progresivo, más o menos guiados por el sig
 ---
 
 ## _Temporizadores y retardadores_
+
+### [Temporizando, que es gerundio](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_10:-temporizando,-que-es-gerundio)
