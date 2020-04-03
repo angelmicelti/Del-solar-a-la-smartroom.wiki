@@ -1,3 +1,7 @@
+Bueno, pues vamos a pasar a la acción. La propuesta que te mando es la siguiente:
+
+**Diseña y construye una cerradura digital** que permita abrir una puerta (por ejemplo, activando un [servomotor](https://angelmicelti.github.io/4ESO/CYR/servomotor.html)) utilizando una llave de madera con una serie de orificios, y que puede colocarse **en dos posiciones**.
+
 ### Llave de 4 bits
 
 Se ha fabricado con cuatro pulsadores, conectados como se indica en esta imagen:  
