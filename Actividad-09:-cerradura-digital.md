@@ -2,11 +2,11 @@
 Habrás tenido muchas llaves en la mano, y las habrás usado sin darte cuenta de cuál es el principio de funcionamiento. No es excesivamente complejo: unos dientes y huecos se insertan en la cerradura y producen el desplazamiento de unos pequeños cilindros que, en la combinación adecuada, provocan la apertura de un pestillo y, posteriormente, de la puerta en cuestión.
 
 ## ¿Qué sería una "cerradura digital"?  
-Cada saliente y cada hueco nos están proporcionando cierta información. Por ejemplo, en nuestra imagen, "saliente","hueco","saliente", "hueco","saliente".  
-Cada saliente o diente y cada hueco se pueden asimilar a un bit.
+Cada saliente y cada hueco nos están proporcionando cierta información. Por ejemplo, en nuestra imagen, "saliente", "hueco", "saliente", "hueco", "saliente".  
+Cada saliente o diente y cada hueco se pueden asimilar a un bit (información).
 
 
-Parece lógico pensar que, a más dientes o salientes, más difícil será abrir la puerta y, por tanto, más **seguridad**. En el ejemplo que tenemos, la llave tiene **cinco bits de seguridad**.  
+Parece lógico pensar que, a más dientes y más huecos, más difícil será abrir la puerta y, por tanto, más **seguridad**. En el ejemplo que tenemos, la llave tiene **cinco bits de seguridad**.  
 
 Sí hiciéramos la llave más larga (con más bits), tendría un mayor nivel de seguridad. 
 
