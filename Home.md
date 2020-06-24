@@ -38,6 +38,9 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
   -  [Act 07_09: relé accionado por luz o por oscuridad](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_09:-rel%C3%A9-accionado-por-luz-o-por-oscuridad)
   -  ~~[Act 07_10: temporizadores](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_10:-temporizando,-que-es-gerundio)~~
 
+  -  [Actividad OPXX: regulación de la intensidad de luz de la habitación.](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OPXX:-regulaci%C3%B3n-de-la-intensidad-de-luz-de-la-habitaci%C3%B3n)
+
+
 ### [Actividad 08: automatiza la luz de tu habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-08:-automatiza-la-luz-de-tu-habitaci%C3%B3n)  
 
 ### [Actividad 09: cerradura digital](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-cerradura-digital)
@@ -45,9 +48,6 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ### [Actividad 10: controla la entrada a tu habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-10:-controla-la-entrada-a-tu-habitaci%C3%B3n)
 
 ---
-## SEGUNDA EVALUACIÓN
-
-
 
 ## TERCERA EVALUACIÓN
 ### [Actividad XX: alarma y sensores](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-alarma-y-sensores)
@@ -66,7 +66,6 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 
 ### [Actividad OPXX: instalación general de la vivienda](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OPXX:-instalaci%C3%B3n-general-de-la-vivienda)
 
-### [Actividad OPXX: regulación de la intensidad de luz de la habitación. Control de luz con una señal PWM]()
 
 
 ### [Actividad OPXX: midiendo la contaminación junto a mi casa](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OPXX:-midiendo-la-contaminaci%C3%B3n-junto-a-mi-casa)
