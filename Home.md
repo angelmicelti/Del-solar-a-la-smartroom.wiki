@@ -45,6 +45,10 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ### [Actividad 10: controla la entrada a tu habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-10:-controla-la-entrada-a-tu-habitaci%C3%B3n)
 
 ---
+## SEGUNDA EVALUACIÓN
+
+
+
 ## TERCERA EVALUACIÓN
 ### [Actividad XX: alarma y sensores](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-alarma-y-sensores)
 
@@ -61,5 +65,8 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ### [Actividad OP2: diseña y construye un cuarto húmedo](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OP2:-dise%C3%B1a-y-construye-un-cuarto-h%C3%BAmedo)
 
 ### [Actividad OPXX: instalación general de la vivienda](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OPXX:-instalaci%C3%B3n-general-de-la-vivienda)
+
+### [Actividad OPXX: regulación de la intensidad de luz de la habitación. Control de luz con una señal PWM]()
+
 
 ### [Actividad OPXX: midiendo la contaminación junto a mi casa](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OPXX:-midiendo-la-contaminaci%C3%B3n-junto-a-mi-casa)
