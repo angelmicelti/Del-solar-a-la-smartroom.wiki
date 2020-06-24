@@ -38,10 +38,10 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
   -  [Act 07_09: relé accionado por luz o por oscuridad](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_09:-rel%C3%A9-accionado-por-luz-o-por-oscuridad)
   -  ~~[Act 07_10: temporizadores](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-07_10:-temporizando,-que-es-gerundio)~~
 
-  -  [Actividad OPXX: regulación de la intensidad de luz de la habitación.](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OPXX:-regulaci%C3%B3n-de-la-intensidad-de-luz-de-la-habitaci%C3%B3n)
-
-
 ### [Actividad 08: automatiza la luz de tu habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-08:-automatiza-la-luz-de-tu-habitaci%C3%B3n)  
+
+###  [Actividad OPXX: regulación de la intensidad de luz de la habitación.](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OPXX:-regulaci%C3%B3n-de-la-intensidad-de-luz-de-la-habitaci%C3%B3n)
+
 
 ### [Actividad 09: cerradura digital](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-cerradura-digital)
 
