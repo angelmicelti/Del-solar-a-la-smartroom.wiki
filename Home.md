@@ -40,8 +40,6 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 
 ### [Actividad 08: automatiza la luz de tu habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-08:-automatiza-la-luz-de-tu-habitaci%C3%B3n)  
 
-###  [Actividad OPXX: regulación de la intensidad de luz de la habitación.](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OPXX:-regulaci%C3%B3n-de-la-intensidad-de-luz-de-la-habitaci%C3%B3n)
-
 
 ### [Actividad 09: cerradura digital](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-cerradura-digital)
 
@@ -65,6 +63,9 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ### [Actividad OP2: diseña y construye un cuarto húmedo](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OP2:-dise%C3%B1a-y-construye-un-cuarto-h%C3%BAmedo)
 
 ### [Actividad OPXX: instalación general de la vivienda](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OPXX:-instalaci%C3%B3n-general-de-la-vivienda)
+
+
+###  [Actividad OPXX: regulación de la intensidad de luz de la habitación.](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OPXX:-regulaci%C3%B3n-de-la-intensidad-de-luz-de-la-habitaci%C3%B3n)
 
 
 
