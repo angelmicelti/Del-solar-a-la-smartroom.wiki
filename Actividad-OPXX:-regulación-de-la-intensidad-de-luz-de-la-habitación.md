@@ -5,6 +5,8 @@ Que vas a reparar un aparato y necesitas más luz, pues giras el mando para el o
 
 En esta actividad vamos a aprender a hacerlo con una herramienta muy útil: el PWM (Pulse Width Modulation). Puedes encontrar la información básica en [este enlace](https://angelmicelti.github.io/4ESO/EAN/apndice_v_pulse_width_modulation_pwm.html).   
 
+Podemos regular también la _velocidad de un motor_.
+
 
 Más adelante, cuando entremos en el mundillo de Arduino, podremos hacer lo mismo con un microcontrolador.
 
