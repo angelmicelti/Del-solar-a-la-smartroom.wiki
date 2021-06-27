@@ -43,6 +43,6 @@ También podríamos implementar esto con una FPGA como la [Icezum Alhambra](http
 
 ## Manos a la obra
 
-Implementa una **cerradura digital que tenga entre cuatro y ocho bits**, y que responda a dos claves diferentes que se podrían asignar, por ejemplo, a dos usuarios distintos.  
+Implementa una **cerradura digital que tenga entre cuatro y ocho bits**, y que responda a **dos claves diferentes** que se podrían asignar, por ejemplo, a **dos usuarios distintos**.  
 
-Construye tu circuito en [Digital](https://github.com/hneemann/Digital).
+Construye tu circuito utilizando el simulador [Digital](https://github.com/hneemann/Digital).
