@@ -110,3 +110,8 @@ Y dicho y hecho: en poco tiempo montaron el circuito con dos conmutadores y una 
 
 
 [![Conmutación hotel](http://img.youtube.com/vi/e_vKzrodp2U/0.jpg)](http://www.youtube.com/watch?v=e_vKzrodp2U "Pulsa para ver la conmutación hotel funcionando")  
+
+Aquí te dejo el esquema del montaje de este circuito. Aunque te pueda parecer complicado, no lo es tanto. Sólo échale un poco de paciencia a la hora de montarlo.  
+
+
+![Montaje de la conmutación hotel](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea06/LamparaHotelMontaje.png "Esquema del montaje de la conmutación hotel")  
