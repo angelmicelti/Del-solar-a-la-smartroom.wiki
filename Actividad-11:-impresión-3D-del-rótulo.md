@@ -6,3 +6,4 @@ Esta herramienta permite hacer cosas de relativa complejidad en poco tiempo, sin
 Bien, pues en nuestro caso vamos a intentar que cada grupo de trabajo imprima el rótulo de su habitación en 3D, obteniendo un resultado parecido a lo siguiente:  
 
 
+
