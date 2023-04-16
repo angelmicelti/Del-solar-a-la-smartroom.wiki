@@ -5,5 +5,8 @@ Esta herramienta permite hacer cosas de relativa complejidad en poco tiempo, sin
 
 Bien, pues en nuestro caso vamos a intentar que cada grupo de trabajo imprima el rótulo de su habitación en 3D, obteniendo un resultado parecido a lo siguiente:  
 
+![Pieza 1](https://github.com/angelmicelti/Del-solar-a-la-smartroom/blob/master/wiki/Tarea11/Rotulos.png "Rótulos diseñados en TinkerCAD")  
+
+
 
 
