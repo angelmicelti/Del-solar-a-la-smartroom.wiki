@@ -29,4 +29,6 @@
 ## [Actividad 8](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-08:-automatiza-la-luz-de-tu-habitaci%C3%B3n)
 ## [Actividad 9](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-09:-cerradura-digital)
 ## [Actividad 10](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-10:-controla-la-entrada-a-tu-habitaci%C3%B3n)
----
+---  
+
+## [Actividad 11](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-11:-controla-la-entrada-a-tu-habitaci%C3%B3n)
