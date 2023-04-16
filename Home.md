@@ -49,7 +49,7 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 
 ## TERCERA EVALUACIÓN  
 
-### [Actividad 11: impresión 3D del rótulo de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-11:-impresi%C3%B3n-3D-del-r%C3%B3tulo)
+### [Actividad 11: impresión 3D del rótulo de la habitación](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-11:-impresi%C3%B3n-3D-del-r%C3%B3tulo-de-la-habitaci%C3%B3n)
 
 ### [Actividad XX: alarma y sensores](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-alarma-y-sensores)
 
