@@ -59,7 +59,11 @@ Posteriormente, les vamos entregando las propuestas de trabajo, que pueden tener
 ### [Actividad XX: acabado](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-XX:-acabado)  
 
 ---
-## ACTIVIDADES VOLUNTARIAS
+## ACTIVIDADES VOLUNTARIAS  
+
+Estas actividades pueden realizarse en cualquier momento, y pueden servir para la atención a la diversidad del alumnado.  
+
+
 ### [Actividad OP1: diseña la habitación en 3D](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OP1:-dise%C3%B1a-la-habitaci%C3%B3n-en-3D)
 
 ### [Actividad OP2: diseña y construye un cuarto húmedo](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-OP2:-dise%C3%B1a-y-construye-un-cuarto-h%C3%BAmedo)
