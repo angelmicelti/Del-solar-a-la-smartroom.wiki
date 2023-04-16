@@ -31,4 +31,4 @@
 ## [Actividad 10](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-10:-controla-la-entrada-a-tu-habitaci%C3%B3n)
 ---  
 
-## [Actividad 11](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-11:-controla-la-entrada-a-tu-habitaci%C3%B3n)
+## [Actividad 11](https://github.com/angelmicelti/Del-solar-a-la-smartroom/wiki/Actividad-11:-impresi%C3%B3n-3D-del-r%C3%B3tulo)
